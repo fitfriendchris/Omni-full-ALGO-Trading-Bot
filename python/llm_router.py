@@ -27,7 +27,7 @@ log = logging.getLogger("llm_router")
 # ── Config ────────────────────────────────────────────────────────────────────
 PROVIDER = os.getenv("OMNI_AI_PROVIDER", "hybrid").lower().strip()
 OLLAMA_HOST = os.getenv("OMNI_OLLAMA_HOST", "http://localhost:11434").rstrip("/")
-OLLAMA_MODEL = os.getenv("OMNI_OLLAMA_MODEL", "llama3.1")
+OLLAMA_MODEL = os.getenv("OMNI_OLLAMA_MODEL", "qwen2.5-abliterate-3b-tuned")
 CLAUDE_MODEL = os.getenv("OMNI_CLAUDE_MODEL", "claude-opus-4-7")
 CLAUDE_TIMEOUT = 15.0
 OLLAMA_TIMEOUT = 10.0

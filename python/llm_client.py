@@ -31,7 +31,11 @@ OLLAMA_BASE      = os.getenv("OMNI_OLLAMA_HOST", "http://localhost:11434")
 KIMI_VIA_OLLAMA  = ["kimi-k2.6:cloud"]          # Ollama endpoint, cloud-routed by Hermes
 KIMI_VIA_OR      = ["moonshotai/kimi-k2",        # OpenRouter — confirmed working
                      "moonshotai/kimi-k2.5"]     # cheaper fallback
-OLLAMA_LOCAL     = ["qwen3.5:9b", "llama3.2:3b"] # pure local, slow
+OLLAMA_LOCAL     = ["qwen2.5-abliterate-3b-tuned",
+                    "qwen2.5-abliterate-1.5b-tuned",
+                    "qwen2.5-abliterate-7b-tuned",
+                    "qwen3.5:9b",
+                    "llama3.2:3b"] # pure local abliterated + fallbacks
 TIMEOUT_CLOUD    = 45.0
 TIMEOUT_LOCAL    = 120.0
 

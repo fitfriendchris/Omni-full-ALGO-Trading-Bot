@@ -135,6 +135,17 @@ def _default_specs(project_root: Path) -> list[ServiceSpec]:
             restart=True,
             max_restarts=50,
         ),
+        # gold_daytrader — day-trading signals from the train-selected,
+        # out-of-sample validated rule set (H1 EMA200 trend + M15 55-bar
+        # breakout + 2.5xATR stop + 3xATR trail, long only).
+        ServiceSpec(
+            name="gold_daytrader",
+            argv=[PY, "-u", str(HERE / "gold_daytrader.py")],
+            cwd=HERE,
+            env={"PYTHONUNBUFFERED": "1"},
+            restart=True,
+            max_restarts=50,
+        ),
         # dashboard — Dash UI on :8050. Was previously run by hand and therefore
         # disappeared whenever the session or machine restarted.
         ServiceSpec(

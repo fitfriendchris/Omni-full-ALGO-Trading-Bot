@@ -192,3 +192,63 @@ That silently reduced a 100,000-bar dataset to 131 bars mid-research and made th
 first probability run return nothing. All research now goes through
 `python/research_data.py`, which reads the bridge directly and substitutes
 nothing. Any future backtest must use it.
+
+---
+
+## Part 7 — Spread sensitivity, and why leverage is not the answer
+
+Measured: same rules, same sequences, varying only the spread charged.
+
+**Validated H1 configuration (size gates off, deceleration off, RR>=2):**
+
+| spread | train avgR | test avgR |
+|---|---|---|
+| 0.58 (live) | +0.249 | +0.221 |
+| 0.45 | +0.289 | +0.236 |
+| 0.35 | +0.321 | +0.247 |
+| 0.25 | +0.352 | +0.258 |
+| 0.15 | +0.383 | +0.269 |
+| 0.05 | +0.414 | +0.280 |
+
+The entire spread range moves test expectancy by only +0.06R. On H1 the stop is
+ATR-scaled (~$15), so a 0.58 spread is just **3.9% of each R**. Spread is close to
+irrelevant at this timeframe.
+
+**M15, gates off:**
+
+| spread | train avgR | test avgR |
+|---|---|---|
+| 0.58 | −0.284 | −0.074 |
+| 0.35 | −0.132 | −0.019 |
+| 0.25 | −0.066 | +0.005 |
+| 0.15 | −0.000 | +0.029 |
+| 0.05 | +0.066 | +0.053 |
+
+Even at a 5-point spread — better than any retail broker offers on gold — M15 AMD
+reaches only +0.053R. **So M15 does not fail because of spread; it fails because
+there is no edge there.** Spread merely finishes it off.
+
+### Leverage does not rebate spread
+
+Leverage sets margin, not trade cost. For the same stop and the same 1% risk:
+
+| stop | lots | spread cost | % of risk | margin 1:1000 | margin 1:50 |
+|---|---|---|---|---|---|
+| $2.50 | 0.0414 | $2.40 | 23.2% | $15.30 | $306.10 |
+| $5.00 | 0.0207 | $1.20 | 11.6% | $7.65 | $153.05 |
+| $10.00 | 0.0104 | $0.60 | 5.8% | $3.83 | $76.52 |
+| $20.00 | 0.0052 | $0.30 | 2.9% | $1.91 | $38.26 |
+
+Spread cost is identical at 1:1000 and 1:50. Only margin differs. In R terms the
+cost is simply `spread / stop_distance`, which contains no leverage term.
+
+The live account holds $7.35 of margin on a $1,036 balance (margin level
+14,092%), so leverage was never the binding constraint — position size is already
+set by risk and stop distance. High leverage removes the brake that would refuse
+an oversized trade; it does not make execution cheaper. In practice offshore
+1:1000 accounts also tend to quote *wider* spreads, and 58 points on gold is
+already wider than the 20-35 many brokers offer.
+
+**Practical conclusion: trade the H1 sequence, not the M15 one.** On H1 the spread
+taxes 3.9% of each R and the edge is +0.22R. On M15 the spread taxes 10-20% of
+each R and there is no edge underneath it.

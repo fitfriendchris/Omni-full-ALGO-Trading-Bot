@@ -188,9 +188,13 @@ def cycle():
     eq = equity()
     cs = contract()
     cfg = dict(CFG)
-    cfg["use_bo_gate"] = False      # ablation: size gates degrade performance
+    # Exact validated configuration (H1): size gates OFF, deceleration gate OFF,
+    # 2:1 RR ON. All three toggles matter — running with use_slow=True gives
+    # train +0.401/test -0.043 (fails), the validated set gives +0.249/+0.221.
+    cfg["use_bo_gate"] = False
     cfg["use_man_gate"] = False
-    cfg["use_rr_gate"] = True       # keep the 2:1 requirement
+    cfg["use_slow"] = False
+    cfg["use_rr_gate"] = True
 
     setups_by_tf, bars_by_tf, report = {}, {}, {}
     for tf in TIMEFRAMES:

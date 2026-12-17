@@ -124,6 +124,27 @@ def _default_specs(project_root: Path) -> list[ServiceSpec]:
             restart=True,
             max_restarts=100,
         ),
+        # edge_engine — the only signal engine backed by measured expectancy.
+        # Emits the validated D1 momentum regime + prev-day levels as context,
+        # writes shared/edge_signals.json and pushes Telegram alerts.
+        ServiceSpec(
+            name="edge_engine",
+            argv=[PY, "-u", str(HERE / "edge_engine.py")],
+            cwd=HERE,
+            env={"PYTHONUNBUFFERED": "1"},
+            restart=True,
+            max_restarts=50,
+        ),
+        # dashboard — Dash UI on :8050. Was previously run by hand and therefore
+        # disappeared whenever the session or machine restarted.
+        ServiceSpec(
+            name="dashboard",
+            argv=[PY, "-u", str(HERE / "dashboard.py")],
+            cwd=HERE,
+            env={"PYTHONUNBUFFERED": "1"},
+            restart=True,
+            max_restarts=50,
+        ),
     ]
 
 

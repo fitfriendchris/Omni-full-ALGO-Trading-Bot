@@ -146,6 +146,17 @@ def _default_specs(project_root: Path) -> list[ServiceSpec]:
             restart=True,
             max_restarts=50,
         ),
+        # amd_scanner — real-time AMD sequence scanner across M15/H1/H4 with
+        # quarter/fib/FVG/order-block confluence and measured liquidity-target
+        # probabilities. Signal only.
+        ServiceSpec(
+            name="amd_scanner",
+            argv=[PY, "-u", str(HERE / "amd_scanner.py")],
+            cwd=HERE,
+            env={"PYTHONUNBUFFERED": "1"},
+            restart=True,
+            max_restarts=50,
+        ),
         # dashboard — Dash UI on :8050. Was previously run by hand and therefore
         # disappeared whenever the session or machine restarted.
         ServiceSpec(

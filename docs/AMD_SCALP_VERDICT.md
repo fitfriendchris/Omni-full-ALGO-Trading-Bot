@@ -1,5 +1,15 @@
 # AMD / ICT Scalp Test — Verdict
 
+> **UPDATE (same day):** this document tested the sweep with fixed R targets and
+> no size/deceleration gates. A sharper test implementing the full specified
+> sequence — 25-500 pip breakout gate, 25-50 pip manipulation gate,
+> deceleration, quarter/fib/FVG/order-block confluence, hard 2:1 RR — is in
+> `AMD_V3_SEQUENCE.md`. Its conclusions are more nuanced: M15 still fails under
+> every configuration, the pip-size gates are counterproductive, but the
+> deceleration condition and the 2:1 RR filter are genuinely useful, and one H1
+> configuration is positive in both train and test. Read that document first.
+
+
 Tested 2026-12-17. Hypothesis supplied by the user: apply ICT concepts to scalp
 trades only, targeting opposing liquidity, using the AMD cycle — Accumulation,
 Manipulation, Distribution.

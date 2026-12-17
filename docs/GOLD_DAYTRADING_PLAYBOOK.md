@@ -128,8 +128,22 @@ data never used to choose them.
 2. **38% win rate.** You will lose roughly 6 trades in 10. A 12-trade losing
    streak has already happened in sample and will happen again. If that breaks
    your discipline, this system will lose you money that the rules did not.
-3. **Thin cost margin.** +0.086R at the 0.53 spread; breakeven near 1.15. On an
-   account with wide gold spreads this edge does not exist. Do not run it there.
+3. **Thin cost margin.** Expectancy by spread, measured on the validated long-only
+   trade list (4.3 years, 591 trades):
+
+   | spread | avgR | total R | win% | PF |
+   |---|---|---|---|---|
+   | 0.53 | +0.086 | +257.6 | 38.3 | 1.20 |
+   | **0.58 (live)** | **+0.080** | **+239.6** | **38.1** | **1.18** |
+   | 0.65 | +0.072 | +214.3 | 37.8 | 1.16 |
+   | 0.80 | +0.054 | +160.2 | 37.3 | 1.12 |
+   | 1.00 | +0.030 | +88.0 | 36.8 | 1.06 |
+   | 1.15 | +0.011 | +33.8 | 36.4 | 1.02 |
+
+   The live spread is 0.58 (bridge ask 3694.69 / bid 3694.11), which costs about
+   7% of expectancy versus the 0.53 used in selection. Still comfortably
+   positive, with breakeven near 1.15 — so roughly half the cost budget is
+   unused. If the broker's gold spread goes above ~1.0, stop trading this.
 4. **It is long-gold in disguise.** It wins because gold trends up and it steps
    out when the H1 trend breaks. It will underperform in a long chop or bear.
 5. **No slippage beyond spread is modelled.** Real fills on news spikes will be

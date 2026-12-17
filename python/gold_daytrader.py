@@ -64,6 +64,7 @@ CFG = {
     "poll_s": 300,
     "long_only": True,
     "scan_bars": 4,        # how many recent closed M15 bars to scan for fills
+    "spread": 0.58,        # live XAUUSD spread: bridge ask-bid = 0.58 (verified)
 }
 
 TOKEN = os.environ.get("OMNI_TELEGRAM_TOKEN", "")
@@ -195,7 +196,7 @@ def update_ledger(m15):
             changed = True
             continue
         risk = abs(t["entry"] - t["sl"])
-        net = r - 0.53 / risk if risk > 0 else r
+        net = r - CFG["spread"] / risk if risk > 0 else r
         t.update(status="WIN" if net > 0 else "LOSS", r=round(net, 3),
                  resolved_at=datetime.now(timezone.utc).isoformat())
         changed = True

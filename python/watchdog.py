@@ -157,6 +157,17 @@ def _default_specs(project_root: Path) -> list[ServiceSpec]:
             restart=True,
             max_restarts=50,
         ),
+        # high_winrate_engine — the 80.9% win-rate pullback process (H1):
+        # EMA200 trend + 1.5ATR dip below EMA50, 3ATR stop, bank 70% at
+        # 0.75ATR then breakeven. Signal only.
+        ServiceSpec(
+            name="high_winrate_engine",
+            argv=[PY, "-u", str(HERE / "high_winrate_engine.py")],
+            cwd=HERE,
+            env={"PYTHONUNBUFFERED": "1"},
+            restart=True,
+            max_restarts=50,
+        ),
         # dashboard — Dash UI on :8050. Was previously run by hand and therefore
         # disappeared whenever the session or machine restarted.
         ServiceSpec(

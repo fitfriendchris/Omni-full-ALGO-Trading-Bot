@@ -1,0 +1,174 @@
+{
+  "generated_at": "2026-12-17T22:41:06.051520+00:00",
+  "data": {
+    "d1": 259,
+    "h4": 1552,
+    "m15": 23689,
+    "m5": 400
+  },
+  "swing_top10": [
+    {
+      "cfg": {
+        "min_bias_score": 75,
+        "ob_disp_mult": 1.5,
+        "fvg_min_frac": 0.05,
+        "sl_buffer": 0.2,
+        "rr": 2.0,
+        "fresh_bars": 12,
+        "min_risk_atr_frac": 0.2,
+        "require_htf_aligned": true
+      },
+      "trades": 49,
+      "wins": 15,
+      "losses": 34,
+      "win_rate": 0.306,
+      "profit_factor": 0.309,
+      "avg_r": -0.4795,
+      "max_dd_r": 25.58,
+      "expectancy": -0.4795
+    },
+    {
+      "cfg": {
+        "min_bias_score": 75,
+        "ob_disp_mult": 1.5,
+        "fvg_min_frac": 0.1,
+        "sl_buffer": 0.2,
+        "rr": 2.0,
+        "fresh_bars": 12,
+        "min_risk_atr_frac": 0.2,
+        "require_htf_aligned": true
+      },
+      "trades": 49,
+      "wins": 15,
+      "losses": 34,
+      "win_rate": 0.306,
+      "profit_factor": 0.309,
+      "avg_r": -0.4795,
+      "max_dd_r": 25.58,
+      "expectancy": -0.4795
+    },
+    {
+      "cfg": {
+        "min_bias_score": 75,
+        "ob_disp_mult": 1.5,
+        "fvg_min_frac": 0.05,
+        "sl_buffer": 0.2,
+        "rr": 3.0,
+        "fresh_bars": 12,
+        "min_risk_atr_frac": 0.2,
+        "require_htf_aligned": true
+      },
+      "trades": 49,
+      "wins": 15,
+      "losses": 34,
+      "win_rate": 0.306,
+      "profit_factor": 0.284,
+      "avg_r": -0.4972,
+      "max_dd_r": 26.14,
+      "expectancy": -0.4972
+    },
+    {
+      "cfg": {
+        "min_bias_score": 75,
+        "ob_disp_mult": 1.5,
+        "fvg_min_frac": 0.1,
+        "sl_buffer": 0.2,
+        "rr": 3.0,
+        "fresh_bars": 12,
+        "min_risk_atr_frac": 0.2,
+        "require_htf_aligned": true
+      },
+      "trades": 49,
+      "wins": 15,
+      "losses": 34,
+      "win_rate": 0.306,
+      "profit_factor": 0.284,
+      "avg_r": -0.4972,
+      "max_dd_r": 26.14,
+      "expectancy": -0.4972
+    },
+    {
+      "cfg": {
+        "min_bias_score": 75,
+        "ob_disp_mult": 2.0,
+        "fvg_min_frac": 0.05,
+        "sl_buffer": 0.2,
+        "rr": 2.0,
+        "fresh_bars": 12,
+        "min_risk_atr_frac": 0.2,
+        "require_htf_aligned": true
+      },
+      "trades": 32,
+      "wins": 7,
+      "losses": 25,
+      "win_rate": 0.219,
+      "profit_factor": 0.123,
+      "avg_r": -0.6855,
+      "max_dd_r": 23.46,
+      "expectancy": -0.6855
+    },
+    {
+      "cfg": {
+        "min_bias_score": 75,
+        "ob_disp_mult": 2.0,
+        "fvg_min_frac": 0.1,
+        "sl_buffer": 0.2,
+        "rr": 2.0,
+        "fresh_bars": 12,
+        "min_risk_atr_frac": 0.2,
+        "require_htf_aligned": true
+      },
+      "trades": 32,
+      "wins": 7,
+      "losses": 25,
+      "win_rate": 0.219,
+      "profit_factor": 0.123,
+      "avg_r": -0.6855,
+      "max_dd_r": 23.46,
+      "expectancy": -0.6855
+    },
+    {
+      "cfg": {
+        "min_bias_score": 75,
+        "ob_disp_mult": 2.0,
+        "fvg_min_frac": 0.05,
+        "sl_buffer": 0.2,
+        "rr": 3.0,
+        "fresh_bars": 12,
+        "min_risk_atr_frac": 0.2,
+        "require_htf_aligned": true
+      },
+      "trades": 32,
+      "wins": 7,
+      "losses": 25,
+      "win_rate": 0.219,
+      "profit_factor": 0.095,
+      "avg_r": -0.7068,
+      "max_dd_r": 23.65,
+      "expectancy": -0.7068
+    },
+    {
+      "cfg": {
+        "min_bias_score": 75,
+        "ob_disp_mult": 2.0,
+        "fvg_min_frac": 0.1,
+        "sl_buffer": 0.2,
+        "rr": 3.0,
+        "fresh_bars": 12,
+        "min_risk_atr_frac": 0.2,
+        "require_htf_aligned": true
+      },
+      "trades": 32,
+      "wins": 7,
+      "losses": 25,
+      "win_rate": 0.219,
+      "profit_factor": 0.095,
+      "avg_r": -0.7068,
+      "max_dd_r": 23.65,
+      "expectancy": -0.7068
+    }
+  ],
+  "day_top10": [],
+  "best_swing": null,
+  "best_day": null
+}

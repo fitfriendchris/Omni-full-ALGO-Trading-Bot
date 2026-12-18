@@ -1,0 +1,6055 @@
+{
+  "generated_at": "2026-12-18T01:15:46.927773+00:00",
+  "symbol": "XAUUSD (proxy GC=F)",
+  "M15": [
+    {
+      "date": "2026-05-25",
+      "timeframe": "M15",
+      "session": "LONDON/NY",
+      "bars": 82,
+      "open": 4566.765,
+      "close": 4559.425,
+      "order_blocks": [
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T04:45:00+00:00",
+          "top": 4565.625,
+          "bot": 4561.968,
+          "body_top": 4564.785,
+          "body_bot": 4562.195,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T05:45:00+00:00",
+          "top": 4557.665,
+          "bot": 4551.598,
+          "body_top": 4556.835,
+          "body_bot": 4553.145,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T06:45:00+00:00",
+          "top": 4563.155,
+          "bot": 4556.005,
+          "body_top": 4562.315,
+          "body_bot": 4556.265,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T09:00:00+00:00",
+          "top": 4558.498,
+          "bot": 4554.665,
+          "body_top": 4555.825,
+          "body_bot": 4555.328,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T11:30:00+00:00",
+          "top": 4576.075,
+          "bot": 4571.435,
+          "body_top": 4574.305,
+          "body_bot": 4571.435,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T11:30:00+00:00",
+          "top": 4576.075,
+          "bot": 4571.435,
+          "body_top": 4574.305,
+          "body_bot": 4571.435,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T17:00:00+00:00",
+          "top": 4577.845,
+          "bot": 4573.145,
+          "body_top": 4573.895,
+          "body_bot": 4573.145,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T22:15:00+00:00",
+          "top": 4575.345,
+          "bot": 4572.598,
+          "body_top": 4573.145,
+          "body_bot": 4572.965,
+          "mitigated": true,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-25T23:00:00+00:00",
+          "top": 4579.035,
+          "bot": 4573.318,
+          "body_top": 4578.985,
+          "body_bot": 4574.405,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-25T23:00:00+00:00",
+          "top": 4579.035,
+          "bot": 4573.318,
+          "body_top": 4578.985,
+          "body_bot": 4574.405,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        }
+      ],
+      "fvgs": [
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T05:15:00+00:00",
+          "top": 4562.588,
+          "bot": 4560.865,
+          "consequent_encroachment": 4561.726,
+          "mitigated": true,
+          "size": 1.723
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T06:45:00+00:00",
+          "top": 4560.585,
+          "bot": 4557.225,
+          "consequent_encroachment": 4558.905,
+          "mitigated": true,
+          "size": 3.36
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T08:15:00+00:00",
+          "top": 4559.225,
+          "bot": 4557.895,
+          "consequent_encroachment": 4558.56,
+          "mitigated": true,
+          "size": 1.33
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T09:30:00+00:00",
+          "top": 4564.525,
+          "bot": 4558.805,
+          "consequent_encroachment": 4561.665,
+          "mitigated": true,
+          "size": 5.72
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T09:45:00+00:00",
+          "top": 4567.435,
+          "bot": 4565.935,
+          "consequent_encroachment": 4566.685,
+          "mitigated": true,
+          "size": 1.5
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T10:00:00+00:00",
+          "top": 4569.725,
+          "bot": 4568.975,
+          "consequent_encroachment": 4569.35,
+          "mitigated": true,
+          "size": 0.75
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T11:45:00+00:00",
+          "top": 4571.435,
+          "bot": 4569.215,
+          "consequent_encroachment": 4570.325,
+          "mitigated": true,
+          "size": 2.22
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T12:00:00+00:00",
+          "top": 4569.065,
+          "bot": 4560.765,
+          "consequent_encroachment": 4564.915,
+          "mitigated": true,
+          "size": 8.3
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T12:30:00+00:00",
+          "top": 4564.005,
+          "bot": 4560.765,
+          "consequent_encroachment": 4562.385,
+          "mitigated": true,
+          "size": 3.24
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T14:00:00+00:00",
+          "top": 4567.238,
+          "bot": 4565.145,
+          "consequent_encroachment": 4566.192,
+          "mitigated": true,
+          "size": 2.093
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T16:30:00+00:00",
+          "top": 4570.725,
+          "bot": 4570.528,
+          "consequent_encroachment": 4570.627,
+          "mitigated": true,
+          "size": 0.197
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T16:45:00+00:00",
+          "top": 4573.145,
+          "bot": 4572.285,
+          "consequent_encroachment": 4572.715,
+          "mitigated": true,
+          "size": 0.86
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T17:15:00+00:00",
+          "top": 4573.145,
+          "bot": 4571.185,
+          "consequent_encroachment": 4572.165,
+          "mitigated": true,
+          "size": 1.96
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T17:30:00+00:00",
+          "top": 4570.165,
+          "bot": 4566.405,
+          "consequent_encroachment": 4568.285,
+          "mitigated": true,
+          "size": 3.76
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T18:00:00+00:00",
+          "top": 4567.345,
+          "bot": 4566.405,
+          "consequent_encroachment": 4566.875,
+          "mitigated": true,
+          "size": 0.94
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T22:00:00+00:00",
+          "top": 4572.598,
+          "bot": 4570.655,
+          "consequent_encroachment": 4571.627,
+          "mitigated": true,
+          "size": 1.943
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T23:15:00+00:00",
+          "top": 4573.318,
+          "bot": 4568.355,
+          "consequent_encroachment": 4570.836,
+          "mitigated": false,
+          "size": 4.963
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T23:30:00+00:00",
+          "top": 4566.965,
+          "bot": 4562.795,
+          "consequent_encroachment": 4564.88,
+          "mitigated": false,
+          "size": 4.17
+        }
+      ]
+    },
+    {
+      "date": "2026-05-26",
+      "timeframe": "M15",
+      "session": "LONDON/NY",
+      "bars": 92,
+      "open": 4559.555,
+      "close": 4519.335,
+      "order_blocks": [
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T00:45:00+00:00",
+          "top": 4551.325,
+          "bot": 4539.135,
+          "body_top": 4549.365,
+          "body_bot": 4547.735,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T07:30:00+00:00",
+          "top": 4529.795,
+          "bot": 4521.485,
+          "body_top": 4529.605,
+          "body_bot": 4526.545,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T07:45:00+00:00",
+          "top": 4538.955,
+          "bot": 4525.075,
+          "body_top": 4538.095,
+          "body_bot": 4526.565,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-26T09:15:00+00:00",
+          "top": 4526.305,
+          "bot": 4518.095,
+          "body_top": 4524.665,
+          "body_bot": 4520.355,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T09:30:00+00:00",
+          "top": 4525.175,
+          "bot": 4512.058,
+          "body_top": 4524.715,
+          "body_bot": 4513.025,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T10:45:00+00:00",
+          "top": 4540.375,
+          "bot": 4532.895,
+          "body_top": 4534.245,
+          "body_bot": 4532.965,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T13:30:00+00:00",
+          "top": 4531.155,
+          "bot": 4521.148,
+          "body_top": 4527.028,
+          "body_bot": 4522.005,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-26T16:15:00+00:00",
+          "top": 4508.755,
+          "bot": 4499.505,
+          "body_top": 4507.835,
+          "body_bot": 4501.275,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-26T18:00:00+00:00",
+          "top": 4493.235,
+          "bot": 4482.365,
+          "body_top": 4490.925,
+          "body_bot": 4487.195,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-26T20:30:00+00:00",
+          "top": 4509.605,
+          "bot": 4505.715,
+          "body_top": 4508.655,
+          "body_bot": 4506.455,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-26T22:30:00+00:00",
+          "top": 4505.665,
+          "bot": 4497.715,
+          "body_top": 4504.035,
+          "body_bot": 4500.465,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-26T23:00:00+00:00",
+          "top": 4513.248,
+          "bot": 4507.335,
+          "body_top": 4510.535,
+          "body_bot": 4508.645,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        }
+      ],
+      "fvgs": [
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T01:30:00+00:00",
+          "top": 4541.515,
+          "bot": 4537.205,
+          "consequent_encroachment": 4539.36,
+          "mitigated": true,
+          "size": 4.31
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T02:30:00+00:00",
+          "top": 4536.185,
+          "bot": 4534.575,
+          "consequent_encroachment": 4535.38,
+          "mitigated": true,
+          "size": 1.61
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T03:00:00+00:00",
+          "top": 4536.615,
+          "bot": 4534.575,
+          "consequent_encroachment": 4535.595,
+          "mitigated": true,
+          "size": 2.04
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T03:15:00+00:00",
+          "top": 4540.715,
+          "bot": 4538.195,
+          "consequent_encroachment": 4539.455,
+          "mitigated": true,
+          "size": 2.52
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T04:00:00+00:00",
+          "top": 4540.565,
+          "bot": 4539.365,
+          "consequent_encroachment": 4539.965,
+          "mitigated": false,
+          "size": 1.2
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T04:15:00+00:00",
+          "top": 4535.805,
+          "bot": 4533.035,
+          "consequent_encroachment": 4534.42,
+          "mitigated": true,
+          "size": 2.77
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T04:30:00+00:00",
+          "top": 4532.325,
+          "bot": 4528.965,
+          "consequent_encroachment": 4530.645,
+          "mitigated": true,
+          "size": 3.36
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T08:15:00+00:00",
+          "top": 4526.965,
+          "bot": 4526.265,
+          "consequent_encroachment": 4526.615,
+          "mitigated": true,
+          "size": 0.7
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T10:00:00+00:00",
+          "top": 4527.305,
+          "bot": 4523.335,
+          "consequent_encroachment": 4525.32,
+          "mitigated": true,
+          "size": 3.97
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T11:00:00+00:00",
+          "top": 4532.895,
+          "bot": 4532.505,
+          "consequent_encroachment": 4532.7,
+          "mitigated": false,
+          "size": 0.39
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T11:15:00+00:00",
+          "top": 4531.475,
+          "bot": 4523.605,
+          "consequent_encroachment": 4527.54,
+          "mitigated": false,
+          "size": 7.87
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T11:30:00+00:00",
+          "top": 4522.625,
+          "bot": 4515.555,
+          "consequent_encroachment": 4519.09,
+          "mitigated": true,
+          "size": 7.07
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T12:45:00+00:00",
+          "top": 4515.835,
+          "bot": 4511.945,
+          "consequent_encroachment": 4513.89,
+          "mitigated": true,
+          "size": 3.89
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T13:45:00+00:00",
+          "top": 4521.148,
+          "bot": 4520.275,
+          "consequent_encroachment": 4520.711,
+          "mitigated": true,
+          "size": 0.873
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T14:45:00+00:00",
+          "top": 4516.685,
+          "bot": 4515.425,
+          "consequent_encroachment": 4516.055,
+          "mitigated": true,
+          "size": 1.26
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T15:00:00+00:00",
+          "top": 4512.475,
+          "bot": 4510.315,
+          "consequent_encroachment": 4511.395,
+          "mitigated": true,
+          "size": 2.16
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T17:15:00+00:00",
+          "top": 4503.035,
+          "bot": 4501.495,
+          "consequent_encroachment": 4502.265,
+          "mitigated": true,
+          "size": 1.54
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T17:45:00+00:00",
+          "top": 4496.805,
+          "bot": 4493.235,
+          "consequent_encroachment": 4495.02,
+          "mitigated": true,
+          "size": 3.57
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T18:15:00+00:00",
+          "top": 4493.975,
+          "bot": 4493.235,
+          "consequent_encroachment": 4493.605,
+          "mitigated": false,
+          "size": 0.74
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T22:45:00+00:00",
+          "top": 4507.335,
+          "bot": 4505.665,
+          "consequent_encroachment": 4506.5,
+          "mitigated": false,
+          "size": 1.67
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T23:30:00+00:00",
+          "top": 4518.205,
+          "bot": 4512.105,
+          "consequent_encroachment": 4515.155,
+          "mitigated": false,
+          "size": 6.1
+        }
+      ]
+    },
+    {
+      "date": "2026-05-27",
+      "timeframe": "M15",
+      "session": "LONDON/NY",
+      "bars": 92,
+      "open": 4519.228,
+      "close": 4446.975,
+      "order_blocks": [
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-27T03:00:00+00:00",
+          "top": 4510.165,
+          "bot": 4504.845,
+          "body_top": 4509.105,
+          "body_bot": 4505.655,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T04:15:00+00:00",
+          "top": 4503.145,
+          "bot": 4499.265,
+          "body_top": 4502.825,
+          "body_bot": 4499.265,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T04:45:00+00:00",
+          "top": 4517.005,
+          "bot": 4508.125,
+          "body_top": 4509.915,
+          "body_bot": 4508.125,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T09:45:00+00:00",
+          "top": 4493.045,
+          "bot": 4488.168,
+          "body_top": 4489.995,
+          "body_bot": 4488.395,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T09:45:00+00:00",
+          "top": 4493.045,
+          "bot": 4488.168,
+          "body_top": 4489.995,
+          "body_bot": 4488.395,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T09:45:00+00:00",
+          "top": 4493.045,
+          "bot": 4488.168,
+          "body_top": 4489.995,
+          "body_bot": 4488.395,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-27T11:00:00+00:00",
+          "top": 4453.165,
+          "bot": 4443.075,
+          "body_top": 4451.055,
+          "body_bot": 4445.775,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-27T11:30:00+00:00",
+          "top": 4444.155,
+          "bot": 4432.135,
+          "body_top": 4443.075,
+          "body_bot": 4440.735,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T11:45:00+00:00",
+          "top": 4444.595,
+          "bot": 4424.755,
+          "body_top": 4442.958,
+          "body_bot": 4428.485,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-27T12:15:00+00:00",
+          "top": 4466.315,
+          "bot": 4427.345,
+          "body_top": 4454.465,
+          "body_bot": 4430.255,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-27T13:15:00+00:00",
+          "top": 4421.158,
+          "bot": 4401.325,
+          "body_top": 4416.575,
+          "body_bot": 4404.665,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        }
+      ],
+      "fvgs": [
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T01:30:00+00:00",
+          "top": 4514.125,
+          "bot": 4510.535,
+          "consequent_encroachment": 4512.33,
+          "mitigated": false,
+          "size": 3.59
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T02:00:00+00:00",
+          "top": 4506.675,
+          "bot": 4505.468,
+          "consequent_encroachment": 4506.072,
+          "mitigated": true,
+          "size": 1.207
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T04:30:00+00:00",
+          "top": 4508.125,
+          "bot": 4503.145,
+          "consequent_encroachment": 4505.635,
+          "mitigated": true,
+          "size": 4.98
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T05:30:00+00:00",
+          "top": 4503.835,
+          "bot": 4502.085,
+          "consequent_encroachment": 4502.96,
+          "mitigated": false,
+          "size": 1.75
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T06:15:00+00:00",
+          "top": 4493.435,
+          "bot": 4487.525,
+          "consequent_encroachment": 4490.48,
+          "mitigated": true,
+          "size": 5.91
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T08:00:00+00:00",
+          "top": 4485.945,
+          "bot": 4483.895,
+          "consequent_encroachment": 4484.92,
+          "mitigated": true,
+          "size": 2.05
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T10:00:00+00:00",
+          "top": 4488.168,
+          "bot": 4486.175,
+          "consequent_encroachment": 4487.172,
+          "mitigated": false,
+          "size": 1.993
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T10:15:00+00:00",
+          "top": 4484.175,
+          "bot": 4477.055,
+          "consequent_encroachment": 4480.615,
+          "mitigated": false,
+          "size": 7.12
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T10:30:00+00:00",
+          "top": 4476.265,
+          "bot": 4466.835,
+          "consequent_encroachment": 4471.55,
+          "mitigated": false,
+          "size": 9.43
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T10:45:00+00:00",
+          "top": 4461.795,
+          "bot": 4453.165,
+          "consequent_encroachment": 4457.48,
+          "mitigated": false,
+          "size": 8.63
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T12:15:00+00:00",
+          "top": 4444.465,
+          "bot": 4437.375,
+          "consequent_encroachment": 4440.92,
+          "mitigated": true,
+          "size": 7.09
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T12:45:00+00:00",
+          "top": 4444.465,
+          "bot": 4438.975,
+          "consequent_encroachment": 4441.72,
+          "mitigated": true,
+          "size": 5.49
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T13:00:00+00:00",
+          "top": 4437.565,
+          "bot": 4421.158,
+          "consequent_encroachment": 4429.361,
+          "mitigated": true,
+          "size": 16.407
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T13:45:00+00:00",
+          "top": 4425.785,
+          "bot": 4425.395,
+          "consequent_encroachment": 4425.59,
+          "mitigated": false,
+          "size": 0.39
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T14:00:00+00:00",
+          "top": 4439.918,
+          "bot": 4433.895,
+          "consequent_encroachment": 4436.907,
+          "mitigated": true,
+          "size": 6.023
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T16:00:00+00:00",
+          "top": 4439.655,
+          "bot": 4438.435,
+          "consequent_encroachment": 4439.045,
+          "mitigated": false,
+          "size": 1.22
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T16:15:00+00:00",
+          "top": 4445.095,
+          "bot": 4441.865,
+          "consequent_encroachment": 4443.48,
+          "mitigated": false,
+          "size": 3.23
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T16:30:00+00:00",
+          "top": 4449.215,
+          "bot": 4447.455,
+          "consequent_encroachment": 4448.335,
+          "mitigated": true,
+          "size": 1.76
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T20:00:00+00:00",
+          "top": 4454.588,
+          "bot": 4453.518,
+          "consequent_encroachment": 4454.053,
+          "mitigated": true,
+          "size": 1.07
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T23:00:00+00:00",
+          "top": 4455.205,
+          "bot": 4454.585,
+          "consequent_encroachment": 4454.895,
+          "mitigated": false,
+          "size": 0.62
+        }
+      ]
+    },
+    {
+      "date": "2026-05-28",
+      "timeframe": "M15",
+      "session": "LONDON/NY",
+      "bars": 92,
+      "open": 4446.955,
+      "close": 4494.735,
+      "order_blocks": [
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T00:45:00+00:00",
+          "top": 4457.585,
+          "bot": 4450.245,
+          "body_top": 4456.678,
+          "body_bot": 4451.805,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T00:45:00+00:00",
+          "top": 4457.585,
+          "bot": 4450.245,
+          "body_top": 4456.678,
+          "body_bot": 4451.805,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T04:45:00+00:00",
+          "top": 4374.798,
+          "bot": 4367.758,
+          "body_top": 4373.638,
+          "body_bot": 4372.745,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-28T05:30:00+00:00",
+          "top": 4393.238,
+          "bot": 4374.695,
+          "body_top": 4389.225,
+          "body_bot": 4378.365,
+          "mitigated": true,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T10:15:00+00:00",
+          "top": 4402.285,
+          "bot": 4393.645,
+          "body_top": 4400.945,
+          "body_bot": 4399.048,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T12:15:00+00:00",
+          "top": 4392.755,
+          "bot": 4379.375,
+          "body_top": 4392.495,
+          "body_bot": 4384.875,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T12:15:00+00:00",
+          "top": 4392.755,
+          "bot": 4379.375,
+          "body_top": 4392.495,
+          "body_bot": 4384.875,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T13:30:00+00:00",
+          "top": 4430.565,
+          "bot": 4417.995,
+          "body_top": 4428.445,
+          "body_bot": 4421.665,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T14:15:00+00:00",
+          "top": 4473.165,
+          "bot": 4450.838,
+          "body_top": 4463.748,
+          "body_bot": 4460.568,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-28T22:15:00+00:00",
+          "top": 4496.148,
+          "bot": 4492.485,
+          "body_top": 4495.388,
+          "body_bot": 4493.445,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T23:30:00+00:00",
+          "top": 4494.225,
+          "bot": 4488.755,
+          "body_top": 4491.865,
+          "body_bot": 4489.545,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        }
+      ],
+      "fvgs": [
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T01:00:00+00:00",
+          "top": 4450.245,
+          "bot": 4440.125,
+          "consequent_encroachment": 4445.185,
+          "mitigated": true,
+          "size": 10.12
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T01:15:00+00:00",
+          "top": 4437.428,
+          "bot": 4426.215,
+          "consequent_encroachment": 4431.822,
+          "mitigated": true,
+          "size": 11.213
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T01:45:00+00:00",
+          "top": 4415.698,
+          "bot": 4412.195,
+          "consequent_encroachment": 4413.947,
+          "mitigated": true,
+          "size": 3.503
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T02:45:00+00:00",
+          "top": 4400.285,
+          "bot": 4397.525,
+          "consequent_encroachment": 4398.905,
+          "mitigated": true,
+          "size": 2.76
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T03:15:00+00:00",
+          "top": 4389.908,
+          "bot": 4387.498,
+          "consequent_encroachment": 4388.703,
+          "mitigated": true,
+          "size": 2.41
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T03:30:00+00:00",
+          "top": 4381.995,
+          "bot": 4379.045,
+          "consequent_encroachment": 4380.52,
+          "mitigated": true,
+          "size": 2.95
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T05:30:00+00:00",
+          "top": 4387.378,
+          "bot": 4379.658,
+          "consequent_encroachment": 4383.518,
+          "mitigated": true,
+          "size": 7.72
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T06:00:00+00:00",
+          "top": 4387.378,
+          "bot": 4384.408,
+          "consequent_encroachment": 4385.893,
+          "mitigated": true,
+          "size": 2.97
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T07:00:00+00:00",
+          "top": 4386.048,
+          "bot": 4384.455,
+          "consequent_encroachment": 4385.252,
+          "mitigated": true,
+          "size": 1.593
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T10:30:00+00:00",
+          "top": 4393.645,
+          "bot": 4388.998,
+          "consequent_encroachment": 4391.322,
+          "mitigated": true,
+          "size": 4.647
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T12:30:00+00:00",
+          "top": 4401.375,
+          "bot": 4392.755,
+          "consequent_encroachment": 4397.065,
+          "mitigated": false,
+          "size": 8.62
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T12:45:00+00:00",
+          "top": 4424.818,
+          "bot": 4402.885,
+          "consequent_encroachment": 4413.852,
+          "mitigated": false,
+          "size": 21.933
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T14:00:00+00:00",
+          "top": 4450.838,
+          "bot": 4434.155,
+          "consequent_encroachment": 4442.496,
+          "mitigated": false,
+          "size": 16.683
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T16:00:00+00:00",
+          "top": 4483.685,
+          "bot": 4482.178,
+          "consequent_encroachment": 4482.932,
+          "mitigated": false,
+          "size": 1.507
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T16:15:00+00:00",
+          "top": 4497.425,
+          "bot": 4485.618,
+          "consequent_encroachment": 4491.522,
+          "mitigated": false,
+          "size": 11.807
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T16:30:00+00:00",
+          "top": 4504.035,
+          "bot": 4502.615,
+          "consequent_encroachment": 4503.325,
+          "mitigated": true,
+          "size": 1.42
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T18:30:00+00:00",
+          "top": 4505.045,
+          "bot": 4503.335,
+          "consequent_encroachment": 4504.19,
+          "mitigated": false,
+          "size": 1.71
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T19:45:00+00:00",
+          "top": 4498.698,
+          "bot": 4498.378,
+          "consequent_encroachment": 4498.538,
+          "mitigated": true,
+          "size": 0.32
+        }
+      ]
+    },
+    {
+      "date": "2026-05-29",
+      "timeframe": "M15",
+      "session": "LONDON/NY",
+      "bars": 84,
+      "open": 4494.795,
+      "close": 4537.498,
+      "order_blocks": [
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T00:45:00+00:00",
+          "top": 4498.185,
+          "bot": 4492.985,
+          "body_top": 4497.775,
+          "body_bot": 4495.935,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T05:30:00+00:00",
+          "top": 4512.545,
+          "bot": 4502.435,
+          "body_top": 4509.795,
+          "body_bot": 4506.455,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T07:15:00+00:00",
+          "top": 4516.875,
+          "bot": 4510.585,
+          "body_top": 4515.945,
+          "body_bot": 4514.025,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-29T07:30:00+00:00",
+          "top": 4526.015,
+          "bot": 4512.695,
+          "body_top": 4525.015,
+          "body_bot": 4513.995,
+          "mitigated": true,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-29T08:45:00+00:00",
+          "top": 4515.925,
+          "bot": 4509.675,
+          "body_top": 4514.895,
+          "body_bot": 4514.705,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T11:45:00+00:00",
+          "top": 4538.765,
+          "bot": 4527.285,
+          "body_top": 4538.225,
+          "body_bot": 4531.045,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-29T14:00:00+00:00",
+          "top": 4552.565,
+          "bot": 4535.055,
+          "body_top": 4543.608,
+          "body_bot": 4536.765,
+          "mitigated": true,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T14:15:00+00:00",
+          "top": 4544.825,
+          "bot": 4525.735,
+          "body_top": 4543.645,
+          "body_bot": 4529.585,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T14:15:00+00:00",
+          "top": 4544.825,
+          "bot": 4525.735,
+          "body_top": 4543.645,
+          "body_bot": 4529.585,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-29T19:00:00+00:00",
+          "top": 4559.875,
+          "bot": 4551.925,
+          "body_top": 4558.005,
+          "body_bot": 4552.825,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        }
+      ],
+      "fvgs": [
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T01:00:00+00:00",
+          "top": 4504.995,
+          "bot": 4498.185,
+          "consequent_encroachment": 4501.59,
+          "mitigated": true,
+          "size": 6.81
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T03:00:00+00:00",
+          "top": 4500.975,
+          "bot": 4498.925,
+          "consequent_encroachment": 4499.95,
+          "mitigated": true,
+          "size": 2.05
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T03:45:00+00:00",
+          "top": 4500.885,
+          "bot": 4498.945,
+          "consequent_encroachment": 4499.915,
+          "mitigated": false,
+          "size": 1.94
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T04:00:00+00:00",
+          "top": 4501.755,
+          "bot": 4501.345,
+          "consequent_encroachment": 4501.55,
+          "mitigated": false,
+          "size": 0.41
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T04:15:00+00:00",
+          "top": 4508.205,
+          "bot": 4505.215,
+          "consequent_encroachment": 4506.71,
+          "mitigated": false,
+          "size": 2.99
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T07:30:00+00:00",
+          "top": 4521.885,
+          "bot": 4516.875,
+          "consequent_encroachment": 4519.38,
+          "mitigated": true,
+          "size": 5.01
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T08:00:00+00:00",
+          "top": 4521.885,
+          "bot": 4517.825,
+          "consequent_encroachment": 4519.855,
+          "mitigated": true,
+          "size": 4.06
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T09:00:00+00:00",
+          "top": 4521.925,
+          "bot": 4515.925,
+          "consequent_encroachment": 4518.925,
+          "mitigated": true,
+          "size": 6.0
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T10:30:00+00:00",
+          "top": 4535.208,
+          "bot": 4530.825,
+          "consequent_encroachment": 4533.016,
+          "mitigated": true,
+          "size": 4.383
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T11:00:00+00:00",
+          "top": 4535.208,
+          "bot": 4534.315,
+          "consequent_encroachment": 4534.761,
+          "mitigated": true,
+          "size": 0.893
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T12:15:00+00:00",
+          "top": 4526.785,
+          "bot": 4523.305,
+          "consequent_encroachment": 4525.045,
+          "mitigated": true,
+          "size": 3.48
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T13:30:00+00:00",
+          "top": 4529.505,
+          "bot": 4529.005,
+          "consequent_encroachment": 4529.255,
+          "mitigated": false,
+          "size": 0.5
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T14:45:00+00:00",
+          "top": 4563.845,
+          "bot": 4541.805,
+          "consequent_encroachment": 4552.825,
+          "mitigated": true,
+          "size": 22.04
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T15:00:00+00:00",
+          "top": 4577.455,
+          "bot": 4570.335,
+          "consequent_encroachment": 4573.895,
+          "mitigated": true,
+          "size": 7.12
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T15:30:00+00:00",
+          "top": 4577.455,
+          "bot": 4571.115,
+          "consequent_encroachment": 4574.285,
+          "mitigated": false,
+          "size": 6.34
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T17:15:00+00:00",
+          "top": 4563.005,
+          "bot": 4561.915,
+          "consequent_encroachment": 4562.46,
+          "mitigated": false,
+          "size": 1.09
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T17:30:00+00:00",
+          "top": 4559.515,
+          "bot": 4557.225,
+          "consequent_encroachment": 4558.37,
+          "mitigated": false,
+          "size": 2.29
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T19:30:00+00:00",
+          "top": 4554.245,
+          "bot": 4551.155,
+          "consequent_encroachment": 4552.7,
+          "mitigated": false,
+          "size": 3.09
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T19:45:00+00:00",
+          "top": 4550.695,
+          "bot": 4548.645,
+          "consequent_encroachment": 4549.67,
+          "mitigated": false,
+          "size": 2.05
+        }
+      ]
+    }
+  ],
+  "M5": [
+    {
+      "date": "2026-05-25",
+      "timeframe": "M5",
+      "session": "LONDON/NY",
+      "bars": 246,
+      "open": 4566.765,
+      "close": 4559.425,
+      "order_blocks": [
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-25T00:40:00+00:00",
+          "top": 4574.758,
+          "bot": 4570.655,
+          "body_top": 4574.758,
+          "body_bot": 4571.375,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T00:45:00+00:00",
+          "top": 4579.285,
+          "bot": 4570.725,
+          "body_top": 4576.388,
+          "body_bot": 4571.415,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T01:35:00+00:00",
+          "top": 4571.578,
+          "bot": 4568.728,
+          "body_top": 4570.298,
+          "body_bot": 4568.728,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T02:40:00+00:00",
+          "top": 4569.395,
+          "bot": 4564.145,
+          "body_top": 4569.275,
+          "body_bot": 4565.065,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T03:35:00+00:00",
+          "top": 4564.005,
+          "bot": 4561.205,
+          "body_top": 4562.515,
+          "body_bot": 4561.205,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-25T04:10:00+00:00",
+          "top": 4562.308,
+          "bot": 4559.715,
+          "body_top": 4561.348,
+          "body_bot": 4560.718,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T04:25:00+00:00",
+          "top": 4565.555,
+          "bot": 4563.668,
+          "body_top": 4564.978,
+          "body_bot": 4563.768,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T05:00:00+00:00",
+          "top": 4565.955,
+          "bot": 4562.695,
+          "body_top": 4565.428,
+          "body_bot": 4564.715,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-25T05:25:00+00:00",
+          "top": 4556.775,
+          "bot": 4553.725,
+          "body_top": 4556.295,
+          "body_bot": 4553.865,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-25T06:25:00+00:00",
+          "top": 4557.105,
+          "bot": 4553.705,
+          "body_top": 4556.275,
+          "body_bot": 4553.975,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T07:00:00+00:00",
+          "top": 4564.675,
+          "bot": 4561.025,
+          "body_top": 4563.795,
+          "body_bot": 4562.355,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-25T07:25:00+00:00",
+          "top": 4556.805,
+          "bot": 4553.858,
+          "body_top": 4555.425,
+          "body_bot": 4554.115,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T07:55:00+00:00",
+          "top": 4565.025,
+          "bot": 4563.015,
+          "body_top": 4564.525,
+          "body_bot": 4563.685,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-25T09:20:00+00:00",
+          "top": 4556.538,
+          "bot": 4555.278,
+          "body_top": 4556.348,
+          "body_bot": 4556.338,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-25T11:05:00+00:00",
+          "top": 4568.478,
+          "bot": 4567.395,
+          "body_top": 4568.335,
+          "body_bot": 4568.105,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-25T11:05:00+00:00",
+          "top": 4568.478,
+          "bot": 4567.395,
+          "body_top": 4568.335,
+          "body_bot": 4568.105,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T11:15:00+00:00",
+          "top": 4575.205,
+          "bot": 4571.685,
+          "body_top": 4574.725,
+          "body_bot": 4571.975,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-25T11:25:00+00:00",
+          "top": 4571.695,
+          "bot": 4569.295,
+          "body_top": 4571.695,
+          "body_bot": 4571.485,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T11:35:00+00:00",
+          "top": 4576.075,
+          "bot": 4572.605,
+          "body_top": 4575.815,
+          "body_bot": 4572.968,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T11:35:00+00:00",
+          "top": 4576.075,
+          "bot": 4572.605,
+          "body_top": 4575.815,
+          "body_bot": 4572.968,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T11:35:00+00:00",
+          "top": 4576.075,
+          "bot": 4572.605,
+          "body_top": 4575.815,
+          "body_bot": 4572.968,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T11:35:00+00:00",
+          "top": 4576.075,
+          "bot": 4572.605,
+          "body_top": 4575.815,
+          "body_bot": 4572.968,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T12:15:00+00:00",
+          "top": 4556.705,
+          "bot": 4553.605,
+          "body_top": 4556.035,
+          "body_bot": 4553.895,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T12:15:00+00:00",
+          "top": 4556.705,
+          "bot": 4553.605,
+          "body_top": 4556.035,
+          "body_bot": 4553.895,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T13:40:00+00:00",
+          "top": 4565.335,
+          "bot": 4563.585,
+          "body_top": 4564.895,
+          "body_bot": 4564.075,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-25T13:55:00+00:00",
+          "top": 4564.775,
+          "bot": 4562.798,
+          "body_top": 4563.245,
+          "body_bot": 4562.918,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-25T15:05:00+00:00",
+          "top": 4568.035,
+          "bot": 4565.468,
+          "body_top": 4568.035,
+          "body_bot": 4566.485,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T16:45:00+00:00",
+          "top": 4573.205,
+          "bot": 4571.605,
+          "body_top": 4572.845,
+          "body_bot": 4571.955,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-25T16:50:00+00:00",
+          "top": 4574.445,
+          "bot": 4570.725,
+          "body_top": 4572.785,
+          "body_bot": 4570.815,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-25T16:50:00+00:00",
+          "top": 4574.445,
+          "bot": 4570.725,
+          "body_top": 4572.785,
+          "body_bot": 4570.815,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-25T17:05:00+00:00",
+          "top": 4575.995,
+          "bot": 4574.165,
+          "body_top": 4575.775,
+          "body_bot": 4575.425,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-25T17:50:00+00:00",
+          "top": 4565.065,
+          "bot": 4563.438,
+          "body_top": 4564.865,
+          "body_bot": 4564.245,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-25T23:00:00+00:00",
+          "top": 4576.198,
+          "bot": 4573.505,
+          "body_top": 4574.405,
+          "body_bot": 4573.778,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-25T23:10:00+00:00",
+          "top": 4579.035,
+          "bot": 4575.265,
+          "body_top": 4578.985,
+          "body_bot": 4575.958,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-25T23:10:00+00:00",
+          "top": 4579.035,
+          "bot": 4575.265,
+          "body_top": 4578.985,
+          "body_bot": 4575.958,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-25T23:10:00+00:00",
+          "top": 4579.035,
+          "bot": 4575.265,
+          "body_top": 4578.985,
+          "body_bot": 4575.958,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-25T23:35:00+00:00",
+          "top": 4562.295,
+          "bot": 4555.005,
+          "body_top": 4561.365,
+          "body_bot": 4560.395,
+          "mitigated": true,
+          "breaker": false,
+          "strength": "MEDIUM"
+        }
+      ],
+      "fvgs": [
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T01:20:00+00:00",
+          "top": 4568.485,
+          "bot": 4566.215,
+          "consequent_encroachment": 4567.35,
+          "mitigated": true,
+          "size": 2.27
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T01:40:00+00:00",
+          "top": 4568.728,
+          "bot": 4564.685,
+          "consequent_encroachment": 4566.707,
+          "mitigated": true,
+          "size": 4.043
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T03:40:00+00:00",
+          "top": 4561.205,
+          "bot": 4558.955,
+          "consequent_encroachment": 4560.08,
+          "mitigated": true,
+          "size": 2.25
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T04:20:00+00:00",
+          "top": 4563.668,
+          "bot": 4561.678,
+          "consequent_encroachment": 4562.673,
+          "mitigated": true,
+          "size": 1.99
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T04:30:00+00:00",
+          "top": 4563.668,
+          "bot": 4562.215,
+          "consequent_encroachment": 4562.941,
+          "mitigated": true,
+          "size": 1.453
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T04:45:00+00:00",
+          "top": 4562.958,
+          "bot": 4562.805,
+          "consequent_encroachment": 4562.881,
+          "mitigated": true,
+          "size": 0.153
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T05:10:00+00:00",
+          "top": 4564.155,
+          "bot": 4563.425,
+          "consequent_encroachment": 4563.79,
+          "mitigated": true,
+          "size": 0.73
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T05:20:00+00:00",
+          "top": 4562.135,
+          "bot": 4556.775,
+          "consequent_encroachment": 4559.455,
+          "mitigated": true,
+          "size": 5.36
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T05:30:00+00:00",
+          "top": 4557.345,
+          "bot": 4556.775,
+          "consequent_encroachment": 4557.06,
+          "mitigated": true,
+          "size": 0.57
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T06:55:00+00:00",
+          "top": 4561.025,
+          "bot": 4559.185,
+          "consequent_encroachment": 4560.105,
+          "mitigated": true,
+          "size": 1.84
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T07:15:00+00:00",
+          "top": 4560.585,
+          "bot": 4555.915,
+          "consequent_encroachment": 4558.25,
+          "mitigated": true,
+          "size": 4.67
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T07:30:00+00:00",
+          "top": 4556.958,
+          "bot": 4556.805,
+          "consequent_encroachment": 4556.881,
+          "mitigated": true,
+          "size": 0.153
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T07:45:00+00:00",
+          "top": 4561.585,
+          "bot": 4561.045,
+          "consequent_encroachment": 4561.315,
+          "mitigated": true,
+          "size": 0.54
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T07:50:00+00:00",
+          "top": 4563.015,
+          "bot": 4562.085,
+          "consequent_encroachment": 4562.55,
+          "mitigated": true,
+          "size": 0.93
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T08:05:00+00:00",
+          "top": 4562.405,
+          "bot": 4561.745,
+          "consequent_encroachment": 4562.075,
+          "mitigated": true,
+          "size": 0.66
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T08:20:00+00:00",
+          "top": 4559.265,
+          "bot": 4555.885,
+          "consequent_encroachment": 4557.575,
+          "mitigated": true,
+          "size": 3.38
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T08:50:00+00:00",
+          "top": 4555.455,
+          "bot": 4555.125,
+          "consequent_encroachment": 4555.29,
+          "mitigated": true,
+          "size": 0.33
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T09:25:00+00:00",
+          "top": 4558.305,
+          "bot": 4556.538,
+          "consequent_encroachment": 4557.422,
+          "mitigated": true,
+          "size": 1.767
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T09:30:00+00:00",
+          "top": 4562.855,
+          "bot": 4558.805,
+          "consequent_encroachment": 4560.83,
+          "mitigated": true,
+          "size": 4.05
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T09:45:00+00:00",
+          "top": 4566.078,
+          "bot": 4565.935,
+          "consequent_encroachment": 4566.007,
+          "mitigated": true,
+          "size": 0.143
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T10:10:00+00:00",
+          "top": 4571.085,
+          "bot": 4570.845,
+          "consequent_encroachment": 4570.965,
+          "mitigated": true,
+          "size": 0.24
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T10:55:00+00:00",
+          "top": 4569.045,
+          "bot": 4568.665,
+          "consequent_encroachment": 4568.855,
+          "mitigated": true,
+          "size": 0.38
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T11:10:00+00:00",
+          "top": 4571.685,
+          "bot": 4568.478,
+          "consequent_encroachment": 4570.082,
+          "mitigated": true,
+          "size": 3.207
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T11:30:00+00:00",
+          "top": 4572.605,
+          "bot": 4571.695,
+          "consequent_encroachment": 4572.15,
+          "mitigated": true,
+          "size": 0.91
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T11:45:00+00:00",
+          "top": 4573.725,
+          "bot": 4571.775,
+          "consequent_encroachment": 4572.75,
+          "mitigated": true,
+          "size": 1.95
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T11:55:00+00:00",
+          "top": 4570.165,
+          "bot": 4569.215,
+          "consequent_encroachment": 4569.69,
+          "mitigated": true,
+          "size": 0.95
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T12:00:00+00:00",
+          "top": 4569.065,
+          "bot": 4564.305,
+          "consequent_encroachment": 4566.685,
+          "mitigated": true,
+          "size": 4.76
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T12:05:00+00:00",
+          "top": 4563.518,
+          "bot": 4561.075,
+          "consequent_encroachment": 4562.297,
+          "mitigated": true,
+          "size": 2.443
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T12:10:00+00:00",
+          "top": 4556.848,
+          "bot": 4556.705,
+          "consequent_encroachment": 4556.776,
+          "mitigated": true,
+          "size": 0.143
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T12:25:00+00:00",
+          "top": 4559.715,
+          "bot": 4557.015,
+          "consequent_encroachment": 4558.365,
+          "mitigated": true,
+          "size": 2.7
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T12:30:00+00:00",
+          "top": 4563.205,
+          "bot": 4560.765,
+          "consequent_encroachment": 4561.985,
+          "mitigated": true,
+          "size": 2.44
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T12:35:00+00:00",
+          "top": 4566.215,
+          "bot": 4563.995,
+          "consequent_encroachment": 4565.105,
+          "mitigated": true,
+          "size": 2.22
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T13:45:00+00:00",
+          "top": 4563.585,
+          "bot": 4563.258,
+          "consequent_encroachment": 4563.422,
+          "mitigated": true,
+          "size": 0.327
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T14:00:00+00:00",
+          "top": 4566.808,
+          "bot": 4564.775,
+          "consequent_encroachment": 4565.791,
+          "mitigated": true,
+          "size": 2.033
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T15:20:00+00:00",
+          "top": 4571.445,
+          "bot": 4570.685,
+          "consequent_encroachment": 4571.065,
+          "mitigated": true,
+          "size": 0.76
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T15:30:00+00:00",
+          "top": 4571.445,
+          "bot": 4571.015,
+          "consequent_encroachment": 4571.23,
+          "mitigated": true,
+          "size": 0.43
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T15:35:00+00:00",
+          "top": 4569.998,
+          "bot": 4569.325,
+          "consequent_encroachment": 4569.662,
+          "mitigated": true,
+          "size": 0.673
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T15:45:00+00:00",
+          "top": 4570.075,
+          "bot": 4569.325,
+          "consequent_encroachment": 4569.7,
+          "mitigated": true,
+          "size": 0.75
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T16:00:00+00:00",
+          "top": 4570.478,
+          "bot": 4569.898,
+          "consequent_encroachment": 4570.188,
+          "mitigated": true,
+          "size": 0.58
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T16:35:00+00:00",
+          "top": 4570.295,
+          "bot": 4569.905,
+          "consequent_encroachment": 4570.1,
+          "mitigated": true,
+          "size": 0.39
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T16:40:00+00:00",
+          "top": 4571.605,
+          "bot": 4570.988,
+          "consequent_encroachment": 4571.297,
+          "mitigated": true,
+          "size": 0.617
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T17:00:00+00:00",
+          "top": 4574.165,
+          "bot": 4573.325,
+          "consequent_encroachment": 4573.745,
+          "mitigated": true,
+          "size": 0.84
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T17:20:00+00:00",
+          "top": 4573.405,
+          "bot": 4571.335,
+          "consequent_encroachment": 4572.37,
+          "mitigated": true,
+          "size": 2.07
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T17:30:00+00:00",
+          "top": 4570.165,
+          "bot": 4569.585,
+          "consequent_encroachment": 4569.875,
+          "mitigated": true,
+          "size": 0.58
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T17:35:00+00:00",
+          "top": 4569.438,
+          "bot": 4567.875,
+          "consequent_encroachment": 4568.657,
+          "mitigated": true,
+          "size": 1.563
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T17:40:00+00:00",
+          "top": 4567.455,
+          "bot": 4566.405,
+          "consequent_encroachment": 4566.93,
+          "mitigated": true,
+          "size": 1.05
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T17:45:00+00:00",
+          "top": 4566.075,
+          "bot": 4565.065,
+          "consequent_encroachment": 4565.57,
+          "mitigated": true,
+          "size": 1.01
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T18:00:00+00:00",
+          "top": 4567.915,
+          "bot": 4565.415,
+          "consequent_encroachment": 4566.665,
+          "mitigated": true,
+          "size": 2.5
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T22:00:00+00:00",
+          "top": 4570.465,
+          "bot": 4569.805,
+          "consequent_encroachment": 4570.135,
+          "mitigated": true,
+          "size": 0.66
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T22:10:00+00:00",
+          "top": 4572.935,
+          "bot": 4572.645,
+          "consequent_encroachment": 4572.79,
+          "mitigated": true,
+          "size": 0.29
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-25T23:10:00+00:00",
+          "top": 4576.985,
+          "bot": 4576.368,
+          "consequent_encroachment": 4576.676,
+          "mitigated": true,
+          "size": 0.617
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T23:20:00+00:00",
+          "top": 4576.985,
+          "bot": 4573.895,
+          "consequent_encroachment": 4575.44,
+          "mitigated": false,
+          "size": 3.09
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T23:25:00+00:00",
+          "top": 4572.698,
+          "bot": 4568.355,
+          "consequent_encroachment": 4570.526,
+          "mitigated": false,
+          "size": 4.343
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-25T23:30:00+00:00",
+          "top": 4566.965,
+          "bot": 4562.295,
+          "consequent_encroachment": 4564.63,
+          "mitigated": false,
+          "size": 4.67
+        }
+      ]
+    },
+    {
+      "date": "2026-05-26",
+      "timeframe": "M5",
+      "session": "LONDON/NY",
+      "bars": 276,
+      "open": 4559.555,
+      "close": 4519.335,
+      "order_blocks": [
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T00:10:00+00:00",
+          "top": 4552.955,
+          "bot": 4547.955,
+          "body_top": 4552.005,
+          "body_bot": 4549.465,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T00:50:00+00:00",
+          "top": 4546.025,
+          "bot": 4539.135,
+          "body_top": 4544.628,
+          "body_bot": 4541.995,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T00:55:00+00:00",
+          "top": 4549.945,
+          "bot": 4541.975,
+          "body_top": 4549.365,
+          "body_bot": 4541.975,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T01:10:00+00:00",
+          "top": 4549.135,
+          "bot": 4545.425,
+          "body_top": 4548.495,
+          "body_bot": 4545.585,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T02:55:00+00:00",
+          "top": 4534.575,
+          "bot": 4532.055,
+          "body_top": 4532.215,
+          "body_bot": 4532.105,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-26T04:15:00+00:00",
+          "top": 4539.365,
+          "bot": 4536.195,
+          "body_top": 4537.895,
+          "body_bot": 4537.065,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T04:55:00+00:00",
+          "top": 4527.645,
+          "bot": 4523.245,
+          "body_top": 4527.625,
+          "body_bot": 4525.275,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T05:50:00+00:00",
+          "top": 4528.115,
+          "bot": 4523.435,
+          "body_top": 4527.735,
+          "body_bot": 4526.865,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-26T06:20:00+00:00",
+          "top": 4534.615,
+          "bot": 4529.945,
+          "body_top": 4533.815,
+          "body_bot": 4530.745,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-26T06:40:00+00:00",
+          "top": 4533.865,
+          "bot": 4531.135,
+          "body_top": 4533.685,
+          "body_bot": 4531.545,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-26T07:00:00+00:00",
+          "top": 4533.395,
+          "bot": 4529.005,
+          "body_top": 4531.475,
+          "body_bot": 4530.805,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T07:35:00+00:00",
+          "top": 4526.285,
+          "bot": 4521.485,
+          "body_top": 4525.875,
+          "body_bot": 4522.995,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T07:50:00+00:00",
+          "top": 4535.305,
+          "bot": 4531.425,
+          "body_top": 4533.195,
+          "body_bot": 4531.505,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-26T07:55:00+00:00",
+          "top": 4538.955,
+          "bot": 4531.485,
+          "body_top": 4538.095,
+          "body_bot": 4531.485,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T09:10:00+00:00",
+          "top": 4523.485,
+          "bot": 4519.145,
+          "body_top": 4523.235,
+          "body_bot": 4520.395,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-26T09:25:00+00:00",
+          "top": 4526.305,
+          "bot": 4521.525,
+          "body_top": 4524.665,
+          "body_bot": 4521.985,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T09:40:00+00:00",
+          "top": 4517.075,
+          "bot": 4512.058,
+          "body_top": 4516.575,
+          "body_bot": 4513.025,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T10:00:00+00:00",
+          "top": 4523.215,
+          "bot": 4519.488,
+          "body_top": 4522.635,
+          "body_bot": 4519.595,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T10:15:00+00:00",
+          "top": 4532.855,
+          "bot": 4527.305,
+          "body_top": 4529.245,
+          "body_bot": 4527.905,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T11:00:00+00:00",
+          "top": 4535.965,
+          "bot": 4532.665,
+          "body_top": 4535.905,
+          "body_bot": 4534.245,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T11:00:00+00:00",
+          "top": 4535.965,
+          "bot": 4532.665,
+          "body_top": 4535.905,
+          "body_bot": 4534.245,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T11:00:00+00:00",
+          "top": 4535.965,
+          "bot": 4532.665,
+          "body_top": 4535.905,
+          "body_bot": 4534.245,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-26T12:30:00+00:00",
+          "top": 4510.445,
+          "bot": 4500.475,
+          "body_top": 4510.305,
+          "body_bot": 4506.115,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T12:35:00+00:00",
+          "top": 4510.235,
+          "bot": 4501.255,
+          "body_top": 4510.235,
+          "body_bot": 4502.068,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T12:35:00+00:00",
+          "top": 4510.235,
+          "bot": 4501.255,
+          "body_top": 4510.235,
+          "body_bot": 4502.068,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T13:40:00+00:00",
+          "top": 4531.155,
+          "bot": 4524.115,
+          "body_top": 4527.028,
+          "body_bot": 4524.365,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-26T17:20:00+00:00",
+          "top": 4506.535,
+          "bot": 4504.005,
+          "body_top": 4506.505,
+          "body_bot": 4504.215,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-26T17:45:00+00:00",
+          "top": 4500.765,
+          "bot": 4498.205,
+          "body_top": 4500.325,
+          "body_bot": 4498.395,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-26T17:45:00+00:00",
+          "top": 4500.765,
+          "bot": 4498.205,
+          "body_top": 4500.325,
+          "body_bot": 4498.395,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T19:25:00+00:00",
+          "top": 4503.425,
+          "bot": 4501.035,
+          "body_top": 4503.095,
+          "body_bot": 4502.025,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T19:50:00+00:00",
+          "top": 4507.835,
+          "bot": 4505.515,
+          "body_top": 4507.57,
+          "body_bot": 4505.705,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-26T20:40:00+00:00",
+          "top": 4509.605,
+          "bot": 4507.648,
+          "body_top": 4508.655,
+          "body_bot": 4508.095,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-26T23:20:00+00:00",
+          "top": 4509.155,
+          "bot": 4504.165,
+          "body_top": 4508.885,
+          "body_bot": 4505.385,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-26T23:20:00+00:00",
+          "top": 4509.155,
+          "bot": 4504.165,
+          "body_top": 4508.885,
+          "body_bot": 4505.385,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-26T23:40:00+00:00",
+          "top": 4526.685,
+          "bot": 4515.085,
+          "body_top": 4526.635,
+          "body_bot": 4515.385,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        }
+      ],
+      "fvgs": [
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T00:15:00+00:00",
+          "top": 4547.955,
+          "bot": 4546.875,
+          "consequent_encroachment": 4547.415,
+          "mitigated": true,
+          "size": 1.08
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T00:25:00+00:00",
+          "top": 4548.945,
+          "bot": 4546.875,
+          "consequent_encroachment": 4547.91,
+          "mitigated": true,
+          "size": 2.07
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T01:30:00+00:00",
+          "top": 4542.785,
+          "bot": 4539.165,
+          "consequent_encroachment": 4540.975,
+          "mitigated": true,
+          "size": 3.62
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T01:35:00+00:00",
+          "top": 4537.095,
+          "bot": 4532.765,
+          "consequent_encroachment": 4534.93,
+          "mitigated": true,
+          "size": 4.33
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T03:10:00+00:00",
+          "top": 4536.615,
+          "bot": 4536.275,
+          "consequent_encroachment": 4536.445,
+          "mitigated": true,
+          "size": 0.34
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T03:20:00+00:00",
+          "top": 4541.065,
+          "bot": 4538.985,
+          "consequent_encroachment": 4540.025,
+          "mitigated": true,
+          "size": 2.08
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T03:40:00+00:00",
+          "top": 4542.865,
+          "bot": 4542.445,
+          "consequent_encroachment": 4542.655,
+          "mitigated": false,
+          "size": 0.42
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T04:00:00+00:00",
+          "top": 4541.145,
+          "bot": 4540.595,
+          "consequent_encroachment": 4540.87,
+          "mitigated": false,
+          "size": 0.55
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T04:05:00+00:00",
+          "top": 4540.375,
+          "bot": 4539.675,
+          "consequent_encroachment": 4540.025,
+          "mitigated": false,
+          "size": 0.7
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T04:20:00+00:00",
+          "top": 4536.195,
+          "bot": 4535.415,
+          "consequent_encroachment": 4535.805,
+          "mitigated": true,
+          "size": 0.78
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T04:25:00+00:00",
+          "top": 4535.055,
+          "bot": 4533.035,
+          "consequent_encroachment": 4534.045,
+          "mitigated": true,
+          "size": 2.02
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T04:30:00+00:00",
+          "top": 4532.325,
+          "bot": 4530.665,
+          "consequent_encroachment": 4531.495,
+          "mitigated": true,
+          "size": 1.66
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T04:35:00+00:00",
+          "top": 4529.445,
+          "bot": 4529.085,
+          "consequent_encroachment": 4529.265,
+          "mitigated": true,
+          "size": 0.36
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T05:30:00+00:00",
+          "top": 4532.185,
+          "bot": 4531.285,
+          "consequent_encroachment": 4531.735,
+          "mitigated": true,
+          "size": 0.9
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T05:40:00+00:00",
+          "top": 4532.185,
+          "bot": 4529.865,
+          "consequent_encroachment": 4531.025,
+          "mitigated": true,
+          "size": 2.32
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T06:00:00+00:00",
+          "top": 4530.035,
+          "bot": 4528.595,
+          "consequent_encroachment": 4529.315,
+          "mitigated": true,
+          "size": 1.44
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T07:20:00+00:00",
+          "top": 4528.705,
+          "bot": 4528.465,
+          "consequent_encroachment": 4528.585,
+          "mitigated": true,
+          "size": 0.24
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T07:30:00+00:00",
+          "top": 4528.705,
+          "bot": 4526.285,
+          "consequent_encroachment": 4527.495,
+          "mitigated": true,
+          "size": 2.42
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T07:45:00+00:00",
+          "top": 4531.425,
+          "bot": 4527.445,
+          "consequent_encroachment": 4529.435,
+          "mitigated": true,
+          "size": 3.98
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T08:05:00+00:00",
+          "top": 4535.085,
+          "bot": 4533.405,
+          "consequent_encroachment": 4534.245,
+          "mitigated": true,
+          "size": 1.68
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T08:10:00+00:00",
+          "top": 4532.518,
+          "bot": 4529.755,
+          "consequent_encroachment": 4531.137,
+          "mitigated": true,
+          "size": 2.763
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T08:25:00+00:00",
+          "top": 4526.045,
+          "bot": 4523.035,
+          "consequent_encroachment": 4524.54,
+          "mitigated": true,
+          "size": 3.01
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T09:30:00+00:00",
+          "top": 4521.525,
+          "bot": 4518.655,
+          "consequent_encroachment": 4520.09,
+          "mitigated": true,
+          "size": 2.87
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T09:55:00+00:00",
+          "top": 4519.488,
+          "bot": 4519.305,
+          "consequent_encroachment": 4519.397,
+          "mitigated": true,
+          "size": 0.183
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T10:05:00+00:00",
+          "top": 4524.915,
+          "bot": 4523.215,
+          "consequent_encroachment": 4524.065,
+          "mitigated": true,
+          "size": 1.7
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T10:10:00+00:00",
+          "top": 4527.305,
+          "bot": 4525.275,
+          "consequent_encroachment": 4526.29,
+          "mitigated": true,
+          "size": 2.03
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T10:25:00+00:00",
+          "top": 4533.175,
+          "bot": 4532.365,
+          "consequent_encroachment": 4532.77,
+          "mitigated": true,
+          "size": 0.81
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T11:10:00+00:00",
+          "top": 4533.645,
+          "bot": 4532.505,
+          "consequent_encroachment": 4533.075,
+          "mitigated": false,
+          "size": 1.14
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T11:15:00+00:00",
+          "top": 4531.475,
+          "bot": 4530.025,
+          "consequent_encroachment": 4530.75,
+          "mitigated": false,
+          "size": 1.45
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T11:20:00+00:00",
+          "top": 4529.775,
+          "bot": 4525.965,
+          "consequent_encroachment": 4527.87,
+          "mitigated": false,
+          "size": 3.81
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T11:25:00+00:00",
+          "top": 4525.135,
+          "bot": 4523.605,
+          "consequent_encroachment": 4524.37,
+          "mitigated": true,
+          "size": 1.53
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T11:30:00+00:00",
+          "top": 4522.625,
+          "bot": 4519.495,
+          "consequent_encroachment": 4521.06,
+          "mitigated": true,
+          "size": 3.13
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T11:35:00+00:00",
+          "top": 4517.155,
+          "bot": 4513.075,
+          "consequent_encroachment": 4515.115,
+          "mitigated": true,
+          "size": 4.08
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T11:55:00+00:00",
+          "top": 4510.465,
+          "bot": 4510.005,
+          "consequent_encroachment": 4510.235,
+          "mitigated": true,
+          "size": 0.46
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T12:40:00+00:00",
+          "top": 4510.465,
+          "bot": 4510.235,
+          "consequent_encroachment": 4510.35,
+          "mitigated": true,
+          "size": 0.23
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T12:45:00+00:00",
+          "top": 4517.255,
+          "bot": 4511.945,
+          "consequent_encroachment": 4514.6,
+          "mitigated": true,
+          "size": 5.31
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T13:50:00+00:00",
+          "top": 4525.085,
+          "bot": 4517.715,
+          "consequent_encroachment": 4521.4,
+          "mitigated": true,
+          "size": 7.37
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T14:20:00+00:00",
+          "top": 4514.795,
+          "bot": 4514.575,
+          "consequent_encroachment": 4514.685,
+          "mitigated": true,
+          "size": 0.22
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T14:50:00+00:00",
+          "top": 4518.455,
+          "bot": 4515.925,
+          "consequent_encroachment": 4517.19,
+          "mitigated": true,
+          "size": 2.53
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T16:05:00+00:00",
+          "top": 4505.235,
+          "bot": 4503.245,
+          "consequent_encroachment": 4504.24,
+          "mitigated": true,
+          "size": 1.99
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T16:25:00+00:00",
+          "top": 4507.168,
+          "bot": 4506.005,
+          "consequent_encroachment": 4506.586,
+          "mitigated": true,
+          "size": 1.163
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T16:40:00+00:00",
+          "top": 4507.965,
+          "bot": 4507.585,
+          "consequent_encroachment": 4507.775,
+          "mitigated": true,
+          "size": 0.38
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T16:45:00+00:00",
+          "top": 4505.965,
+          "bot": 4505.675,
+          "consequent_encroachment": 4505.82,
+          "mitigated": true,
+          "size": 0.29
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T17:25:00+00:00",
+          "top": 4504.005,
+          "bot": 4501.495,
+          "consequent_encroachment": 4502.75,
+          "mitigated": true,
+          "size": 2.51
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T17:50:00+00:00",
+          "top": 4498.205,
+          "bot": 4496.795,
+          "consequent_encroachment": 4497.5,
+          "mitigated": true,
+          "size": 1.41
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T17:55:00+00:00",
+          "top": 4495.845,
+          "bot": 4493.235,
+          "consequent_encroachment": 4494.54,
+          "mitigated": true,
+          "size": 2.61
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T18:00:00+00:00",
+          "top": 4489.685,
+          "bot": 4489.035,
+          "consequent_encroachment": 4489.36,
+          "mitigated": true,
+          "size": 0.65
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T18:20:00+00:00",
+          "top": 4491.905,
+          "bot": 4490.605,
+          "consequent_encroachment": 4491.255,
+          "mitigated": false,
+          "size": 1.3
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T18:25:00+00:00",
+          "top": 4493.975,
+          "bot": 4492.865,
+          "consequent_encroachment": 4493.42,
+          "mitigated": false,
+          "size": 1.11
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T18:45:00+00:00",
+          "top": 4497.225,
+          "bot": 4496.505,
+          "consequent_encroachment": 4496.865,
+          "mitigated": false,
+          "size": 0.72
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T19:15:00+00:00",
+          "top": 4502.058,
+          "bot": 4500.885,
+          "consequent_encroachment": 4501.471,
+          "mitigated": true,
+          "size": 1.173
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T20:35:00+00:00",
+          "top": 4507.648,
+          "bot": 4507.465,
+          "consequent_encroachment": 4507.557,
+          "mitigated": true,
+          "size": 0.183
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-26T20:45:00+00:00",
+          "top": 4507.648,
+          "bot": 4506.285,
+          "consequent_encroachment": 4506.967,
+          "mitigated": true,
+          "size": 1.363
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T22:50:00+00:00",
+          "top": 4506.355,
+          "bot": 4502.605,
+          "consequent_encroachment": 4504.48,
+          "mitigated": false,
+          "size": 3.75
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T22:55:00+00:00",
+          "top": 4509.228,
+          "bot": 4506.905,
+          "consequent_encroachment": 4508.066,
+          "mitigated": true,
+          "size": 2.323
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T23:25:00+00:00",
+          "top": 4510.865,
+          "bot": 4509.155,
+          "consequent_encroachment": 4510.01,
+          "mitigated": false,
+          "size": 1.71
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T23:30:00+00:00",
+          "top": 4512.325,
+          "bot": 4512.105,
+          "consequent_encroachment": 4512.215,
+          "mitigated": false,
+          "size": 0.22
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-26T23:40:00+00:00",
+          "top": 4520.045,
+          "bot": 4515.665,
+          "consequent_encroachment": 4517.855,
+          "mitigated": false,
+          "size": 4.38
+        }
+      ]
+    },
+    {
+      "date": "2026-05-27",
+      "timeframe": "M5",
+      "session": "LONDON/NY",
+      "bars": 276,
+      "open": 4519.228,
+      "close": 4446.975,
+      "order_blocks": [
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T00:05:00+00:00",
+          "top": 4523.885,
+          "bot": 4519.505,
+          "body_top": 4522.015,
+          "body_bot": 4520.535,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-27T02:10:00+00:00",
+          "top": 4504.215,
+          "bot": 4501.795,
+          "body_top": 4503.865,
+          "body_bot": 4503.135,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T02:15:00+00:00",
+          "top": 4504.905,
+          "bot": 4498.718,
+          "body_top": 4503.835,
+          "body_bot": 4499.315,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-27T02:25:00+00:00",
+          "top": 4505.468,
+          "bot": 4503.635,
+          "body_top": 4505.195,
+          "body_bot": 4503.845,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-27T03:40:00+00:00",
+          "top": 4504.938,
+          "bot": 4502.378,
+          "body_top": 4503.995,
+          "body_bot": 4502.595,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T04:25:00+00:00",
+          "top": 4502.135,
+          "bot": 4499.265,
+          "body_top": 4502.115,
+          "body_bot": 4499.265,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T04:25:00+00:00",
+          "top": 4502.135,
+          "bot": 4499.265,
+          "body_top": 4502.115,
+          "body_bot": 4499.265,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T04:45:00+00:00",
+          "top": 4517.005,
+          "bot": 4508.125,
+          "body_top": 4516.295,
+          "body_bot": 4508.125,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T05:25:00+00:00",
+          "top": 4507.865,
+          "bot": 4505.495,
+          "body_top": 4506.995,
+          "body_bot": 4505.935,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T05:35:00+00:00",
+          "top": 4500.645,
+          "bot": 4494.345,
+          "body_top": 4499.375,
+          "body_bot": 4496.445,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T07:50:00+00:00",
+          "top": 4480.285,
+          "bot": 4475.605,
+          "body_top": 4479.305,
+          "body_bot": 4479.055,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T08:50:00+00:00",
+          "top": 4498.645,
+          "bot": 4495.495,
+          "body_top": 4498.095,
+          "body_bot": 4496.415,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T09:50:00+00:00",
+          "top": 4492.865,
+          "bot": 4489.405,
+          "body_top": 4492.308,
+          "body_bot": 4489.415,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T10:05:00+00:00",
+          "top": 4488.935,
+          "bot": 4486.065,
+          "body_top": 4486.935,
+          "body_bot": 4486.285,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T10:20:00+00:00",
+          "top": 4481.035,
+          "bot": 4477.895,
+          "body_top": 4479.715,
+          "body_bot": 4479.515,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T10:40:00+00:00",
+          "top": 4469.995,
+          "bot": 4462.425,
+          "body_top": 4465.565,
+          "body_bot": 4463.325,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T12:10:00+00:00",
+          "top": 4433.435,
+          "bot": 4428.685,
+          "body_top": 4432.825,
+          "body_bot": 4430.225,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-27T12:50:00+00:00",
+          "top": 4446.785,
+          "bot": 4440.905,
+          "body_top": 4445.975,
+          "body_bot": 4444.898,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T13:20:00+00:00",
+          "top": 4417.025,
+          "bot": 4405.625,
+          "body_top": 4416.465,
+          "body_bot": 4411.265,
+          "mitigated": true,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-27T13:25:00+00:00",
+          "top": 4419.295,
+          "bot": 4401.325,
+          "body_top": 4416.465,
+          "body_bot": 4404.665,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-27T15:35:00+00:00",
+          "top": 4440.635,
+          "bot": 4437.528,
+          "body_top": 4440.635,
+          "body_bot": 4438.505,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-27T16:55:00+00:00",
+          "top": 4451.385,
+          "bot": 4449.275,
+          "body_top": 4450.638,
+          "body_bot": 4450.518,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T19:15:00+00:00",
+          "top": 4452.155,
+          "bot": 4449.545,
+          "body_top": 4451.525,
+          "body_bot": 4449.865,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-27T19:50:00+00:00",
+          "top": 4452.748,
+          "bot": 4450.458,
+          "body_top": 4451.838,
+          "body_bot": 4450.988,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-27T20:50:00+00:00",
+          "top": 4454.985,
+          "bot": 4453.718,
+          "body_top": 4454.715,
+          "body_bot": 4454.065,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-27T22:30:00+00:00",
+          "top": 4459.895,
+          "bot": 4454.965,
+          "body_top": 4459.478,
+          "body_bot": 4457.035,
+          "mitigated": true,
+          "breaker": false,
+          "strength": "MEDIUM"
+        }
+      ],
+      "fvgs": [
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T00:20:00+00:00",
+          "top": 4519.805,
+          "bot": 4518.595,
+          "consequent_encroachment": 4519.2,
+          "mitigated": false,
+          "size": 1.21
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T01:40:00+00:00",
+          "top": 4511.275,
+          "bot": 4510.535,
+          "consequent_encroachment": 4510.905,
+          "mitigated": true,
+          "size": 0.74
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T02:00:00+00:00",
+          "top": 4506.675,
+          "bot": 4505.445,
+          "consequent_encroachment": 4506.06,
+          "mitigated": true,
+          "size": 1.23
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T02:35:00+00:00",
+          "top": 4503.515,
+          "bot": 4502.035,
+          "consequent_encroachment": 4502.775,
+          "mitigated": true,
+          "size": 1.48
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T02:50:00+00:00",
+          "top": 4503.325,
+          "bot": 4501.565,
+          "consequent_encroachment": 4502.445,
+          "mitigated": true,
+          "size": 1.76
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T02:55:00+00:00",
+          "top": 4504.845,
+          "bot": 4504.675,
+          "consequent_encroachment": 4504.76,
+          "mitigated": true,
+          "size": 0.17
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T03:25:00+00:00",
+          "top": 4508.195,
+          "bot": 4506.995,
+          "consequent_encroachment": 4507.595,
+          "mitigated": true,
+          "size": 1.2
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T03:30:00+00:00",
+          "top": 4505.318,
+          "bot": 4504.598,
+          "consequent_encroachment": 4504.958,
+          "mitigated": true,
+          "size": 0.72
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T03:50:00+00:00",
+          "top": 4503.215,
+          "bot": 4501.965,
+          "consequent_encroachment": 4502.59,
+          "mitigated": true,
+          "size": 1.25
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T03:55:00+00:00",
+          "top": 4501.635,
+          "bot": 4500.295,
+          "consequent_encroachment": 4500.965,
+          "mitigated": true,
+          "size": 1.34
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T04:05:00+00:00",
+          "top": 4500.815,
+          "bot": 4500.295,
+          "consequent_encroachment": 4500.555,
+          "mitigated": true,
+          "size": 0.52
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T04:35:00+00:00",
+          "top": 4502.285,
+          "bot": 4501.535,
+          "consequent_encroachment": 4501.91,
+          "mitigated": true,
+          "size": 0.75
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T04:40:00+00:00",
+          "top": 4508.125,
+          "bot": 4502.735,
+          "consequent_encroachment": 4505.43,
+          "mitigated": true,
+          "size": 5.39
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T04:45:00+00:00",
+          "top": 4511.395,
+          "bot": 4508.175,
+          "consequent_encroachment": 4509.785,
+          "mitigated": true,
+          "size": 3.22
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T05:10:00+00:00",
+          "top": 4510.025,
+          "bot": 4508.785,
+          "consequent_encroachment": 4509.405,
+          "mitigated": false,
+          "size": 1.24
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T05:15:00+00:00",
+          "top": 4508.575,
+          "bot": 4506.815,
+          "consequent_encroachment": 4507.695,
+          "mitigated": false,
+          "size": 1.76
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T05:30:00+00:00",
+          "top": 4505.495,
+          "bot": 4500.645,
+          "consequent_encroachment": 4503.07,
+          "mitigated": false,
+          "size": 4.85
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T06:15:00+00:00",
+          "top": 4493.435,
+          "bot": 4490.228,
+          "consequent_encroachment": 4491.832,
+          "mitigated": true,
+          "size": 3.207
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T06:40:00+00:00",
+          "top": 4486.715,
+          "bot": 4485.675,
+          "consequent_encroachment": 4486.195,
+          "mitigated": true,
+          "size": 1.04
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T07:35:00+00:00",
+          "top": 4484.605,
+          "bot": 4484.455,
+          "consequent_encroachment": 4484.53,
+          "mitigated": true,
+          "size": 0.15
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T07:45:00+00:00",
+          "top": 4481.975,
+          "bot": 4480.285,
+          "consequent_encroachment": 4481.13,
+          "mitigated": true,
+          "size": 1.69
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T07:55:00+00:00",
+          "top": 4481.598,
+          "bot": 4480.285,
+          "consequent_encroachment": 4480.941,
+          "mitigated": true,
+          "size": 1.313
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T08:00:00+00:00",
+          "top": 4484.725,
+          "bot": 4482.165,
+          "consequent_encroachment": 4483.445,
+          "mitigated": true,
+          "size": 2.56
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T08:15:00+00:00",
+          "top": 4487.615,
+          "bot": 4487.005,
+          "consequent_encroachment": 4487.31,
+          "mitigated": true,
+          "size": 0.61
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T08:35:00+00:00",
+          "top": 4492.508,
+          "bot": 4489.315,
+          "consequent_encroachment": 4490.912,
+          "mitigated": true,
+          "size": 3.193
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T09:00:00+00:00",
+          "top": 4494.768,
+          "bot": 4492.395,
+          "consequent_encroachment": 4493.582,
+          "mitigated": false,
+          "size": 2.373
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T09:25:00+00:00",
+          "top": 4490.728,
+          "bot": 4490.615,
+          "consequent_encroachment": 4490.672,
+          "mitigated": true,
+          "size": 0.113
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T09:40:00+00:00",
+          "top": 4489.975,
+          "bot": 4489.765,
+          "consequent_encroachment": 4489.87,
+          "mitigated": true,
+          "size": 0.21
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T09:50:00+00:00",
+          "top": 4489.965,
+          "bot": 4489.765,
+          "consequent_encroachment": 4489.865,
+          "mitigated": true,
+          "size": 0.2
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T10:00:00+00:00",
+          "top": 4489.965,
+          "bot": 4488.935,
+          "consequent_encroachment": 4489.45,
+          "mitigated": false,
+          "size": 1.03
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T10:15:00+00:00",
+          "top": 4484.175,
+          "bot": 4481.035,
+          "consequent_encroachment": 4482.605,
+          "mitigated": false,
+          "size": 3.14
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T10:25:00+00:00",
+          "top": 4477.895,
+          "bot": 4477.055,
+          "consequent_encroachment": 4477.475,
+          "mitigated": false,
+          "size": 0.84
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T10:30:00+00:00",
+          "top": 4476.265,
+          "bot": 4475.615,
+          "consequent_encroachment": 4475.94,
+          "mitigated": false,
+          "size": 0.65
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T10:35:00+00:00",
+          "top": 4472.205,
+          "bot": 4469.995,
+          "consequent_encroachment": 4471.1,
+          "mitigated": false,
+          "size": 2.21
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T10:45:00+00:00",
+          "top": 4462.425,
+          "bot": 4450.015,
+          "consequent_encroachment": 4456.22,
+          "mitigated": false,
+          "size": 12.41
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T11:20:00+00:00",
+          "top": 4447.485,
+          "bot": 4446.055,
+          "consequent_encroachment": 4446.77,
+          "mitigated": true,
+          "size": 1.43
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T11:50:00+00:00",
+          "top": 4438.875,
+          "bot": 4433.865,
+          "consequent_encroachment": 4436.37,
+          "mitigated": true,
+          "size": 5.01
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T12:15:00+00:00",
+          "top": 4442.165,
+          "bot": 4433.435,
+          "consequent_encroachment": 4437.8,
+          "mitigated": true,
+          "size": 8.73
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T12:55:00+00:00",
+          "top": 4440.905,
+          "bot": 4438.975,
+          "consequent_encroachment": 4439.94,
+          "mitigated": true,
+          "size": 1.93
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T13:00:00+00:00",
+          "top": 4437.565,
+          "bot": 4432.155,
+          "consequent_encroachment": 4434.86,
+          "mitigated": true,
+          "size": 5.41
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T13:05:00+00:00",
+          "top": 4429.305,
+          "bot": 4420.315,
+          "consequent_encroachment": 4424.81,
+          "mitigated": true,
+          "size": 8.99
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T14:00:00+00:00",
+          "top": 4436.485,
+          "bot": 4428.335,
+          "consequent_encroachment": 4432.41,
+          "mitigated": false,
+          "size": 8.15
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T14:05:00+00:00",
+          "top": 4443.015,
+          "bot": 4437.965,
+          "consequent_encroachment": 4440.49,
+          "mitigated": true,
+          "size": 5.05
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T14:20:00+00:00",
+          "top": 4446.685,
+          "bot": 4445.805,
+          "consequent_encroachment": 4446.245,
+          "mitigated": true,
+          "size": 0.88
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T14:45:00+00:00",
+          "top": 4439.855,
+          "bot": 4439.625,
+          "consequent_encroachment": 4439.74,
+          "mitigated": true,
+          "size": 0.23
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T15:25:00+00:00",
+          "top": 4435.835,
+          "bot": 4433.915,
+          "consequent_encroachment": 4434.875,
+          "mitigated": true,
+          "size": 1.92
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T15:30:00+00:00",
+          "top": 4437.528,
+          "bot": 4435.835,
+          "consequent_encroachment": 4436.682,
+          "mitigated": true,
+          "size": 1.693
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T16:10:00+00:00",
+          "top": 4439.655,
+          "bot": 4437.985,
+          "consequent_encroachment": 4438.82,
+          "mitigated": false,
+          "size": 1.67
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T16:15:00+00:00",
+          "top": 4441.555,
+          "bot": 4440.715,
+          "consequent_encroachment": 4441.135,
+          "mitigated": false,
+          "size": 0.84
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T16:20:00+00:00",
+          "top": 4443.335,
+          "bot": 4442.975,
+          "consequent_encroachment": 4443.155,
+          "mitigated": true,
+          "size": 0.36
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T16:25:00+00:00",
+          "top": 4445.095,
+          "bot": 4444.045,
+          "consequent_encroachment": 4444.57,
+          "mitigated": true,
+          "size": 1.05
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T16:30:00+00:00",
+          "top": 4448.245,
+          "bot": 4447.455,
+          "consequent_encroachment": 4447.85,
+          "mitigated": true,
+          "size": 0.79
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T17:05:00+00:00",
+          "top": 4447.055,
+          "bot": 4445.635,
+          "consequent_encroachment": 4446.345,
+          "mitigated": true,
+          "size": 1.42
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T17:15:00+00:00",
+          "top": 4445.748,
+          "bot": 4445.635,
+          "consequent_encroachment": 4445.691,
+          "mitigated": false,
+          "size": 0.113
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T17:25:00+00:00",
+          "top": 4449.638,
+          "bot": 4448.215,
+          "consequent_encroachment": 4448.926,
+          "mitigated": true,
+          "size": 1.423
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T18:00:00+00:00",
+          "top": 4450.145,
+          "bot": 4449.908,
+          "consequent_encroachment": 4450.026,
+          "mitigated": true,
+          "size": 0.237
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T18:15:00+00:00",
+          "top": 4452.255,
+          "bot": 4449.898,
+          "consequent_encroachment": 4451.077,
+          "mitigated": true,
+          "size": 2.357
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T18:20:00+00:00",
+          "top": 4454.125,
+          "bot": 4452.935,
+          "consequent_encroachment": 4453.53,
+          "mitigated": true,
+          "size": 1.19
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T18:30:00+00:00",
+          "top": 4454.125,
+          "bot": 4453.255,
+          "consequent_encroachment": 4453.69,
+          "mitigated": true,
+          "size": 0.87
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T19:45:00+00:00",
+          "top": 4452.975,
+          "bot": 4452.748,
+          "consequent_encroachment": 4452.861,
+          "mitigated": true,
+          "size": 0.227
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T19:50:00+00:00",
+          "top": 4451.695,
+          "bot": 4450.785,
+          "consequent_encroachment": 4451.24,
+          "mitigated": true,
+          "size": 0.91
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T20:00:00+00:00",
+          "top": 4451.488,
+          "bot": 4450.785,
+          "consequent_encroachment": 4451.137,
+          "mitigated": true,
+          "size": 0.703
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T20:10:00+00:00",
+          "top": 4455.118,
+          "bot": 4453.328,
+          "consequent_encroachment": 4454.223,
+          "mitigated": true,
+          "size": 1.79
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-27T20:15:00+00:00",
+          "top": 4455.815,
+          "bot": 4455.125,
+          "consequent_encroachment": 4455.47,
+          "mitigated": true,
+          "size": 0.69
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T20:25:00+00:00",
+          "top": 4455.815,
+          "bot": 4455.558,
+          "consequent_encroachment": 4455.686,
+          "mitigated": true,
+          "size": 0.257
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T20:30:00+00:00",
+          "top": 4454.588,
+          "bot": 4454.318,
+          "consequent_encroachment": 4454.453,
+          "mitigated": true,
+          "size": 0.27
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T20:35:00+00:00",
+          "top": 4454.355,
+          "bot": 4453.695,
+          "consequent_encroachment": 4454.025,
+          "mitigated": true,
+          "size": 0.66
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T22:45:00+00:00",
+          "top": 4457.845,
+          "bot": 4457.695,
+          "consequent_encroachment": 4457.77,
+          "mitigated": false,
+          "size": 0.15
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T23:05:00+00:00",
+          "top": 4454.675,
+          "bot": 4453.975,
+          "consequent_encroachment": 4454.325,
+          "mitigated": false,
+          "size": 0.7
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-27T23:45:00+00:00",
+          "top": 4450.365,
+          "bot": 4448.795,
+          "consequent_encroachment": 4449.58,
+          "mitigated": false,
+          "size": 1.57
+        }
+      ]
+    },
+    {
+      "date": "2026-05-28",
+      "timeframe": "M5",
+      "session": "LONDON/NY",
+      "bars": 276,
+      "open": 4446.955,
+      "close": 4494.735,
+      "order_blocks": [
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T00:00:00+00:00",
+          "top": 4452.285,
+          "bot": 4445.155,
+          "body_top": 4449.225,
+          "body_bot": 4446.955,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-28T00:10:00+00:00",
+          "top": 4449.735,
+          "bot": 4444.275,
+          "body_top": 4449.005,
+          "body_bot": 4444.385,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-28T00:50:00+00:00",
+          "top": 4454.205,
+          "bot": 4451.155,
+          "body_top": 4453.535,
+          "body_bot": 4451.278,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T00:55:00+00:00",
+          "top": 4457.585,
+          "bot": 4450.245,
+          "body_top": 4456.678,
+          "body_bot": 4451.278,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T00:55:00+00:00",
+          "top": 4457.585,
+          "bot": 4450.245,
+          "body_top": 4456.678,
+          "body_bot": 4451.278,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T00:55:00+00:00",
+          "top": 4457.585,
+          "bot": 4450.245,
+          "body_top": 4456.678,
+          "body_bot": 4451.278,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T01:30:00+00:00",
+          "top": 4425.385,
+          "bot": 4416.798,
+          "body_top": 4424.998,
+          "body_bot": 4418.845,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T03:05:00+00:00",
+          "top": 4397.525,
+          "bot": 4393.798,
+          "body_top": 4396.148,
+          "body_bot": 4395.315,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T03:25:00+00:00",
+          "top": 4387.848,
+          "bot": 4383.008,
+          "body_top": 4387.268,
+          "body_bot": 4386.238,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T05:15:00+00:00",
+          "top": 4375.905,
+          "bot": 4371.438,
+          "body_top": 4375.115,
+          "body_bot": 4374.045,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T05:50:00+00:00",
+          "top": 4395.548,
+          "bot": 4390.635,
+          "body_top": 4393.108,
+          "body_bot": 4392.075,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-28T07:10:00+00:00",
+          "top": 4391.518,
+          "bot": 4386.395,
+          "body_top": 4391.518,
+          "body_bot": 4388.468,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-28T08:00:00+00:00",
+          "top": 4392.825,
+          "bot": 4386.285,
+          "body_top": 4387.238,
+          "body_bot": 4387.155,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-28T09:10:00+00:00",
+          "top": 4390.525,
+          "bot": 4386.415,
+          "body_top": 4389.275,
+          "body_bot": 4389.035,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-28T10:00:00+00:00",
+          "top": 4394.648,
+          "bot": 4391.365,
+          "body_top": 4393.435,
+          "body_bot": 4393.418,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-28T10:20:00+00:00",
+          "top": 4399.238,
+          "bot": 4393.645,
+          "body_top": 4399.238,
+          "body_bot": 4395.615,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T10:25:00+00:00",
+          "top": 4402.285,
+          "bot": 4395.335,
+          "body_top": 4400.945,
+          "body_bot": 4395.465,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T10:25:00+00:00",
+          "top": 4402.285,
+          "bot": 4395.335,
+          "body_top": 4400.945,
+          "body_bot": 4395.465,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T12:10:00+00:00",
+          "top": 4392.615,
+          "bot": 4388.505,
+          "body_top": 4392.475,
+          "body_bot": 4391.405,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T12:10:00+00:00",
+          "top": 4392.615,
+          "bot": 4388.505,
+          "body_top": 4392.475,
+          "body_bot": 4391.405,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T12:20:00+00:00",
+          "top": 4389.518,
+          "bot": 4379.375,
+          "body_top": 4388.205,
+          "body_bot": 4381.285,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T12:20:00+00:00",
+          "top": 4389.518,
+          "bot": 4379.375,
+          "body_top": 4388.205,
+          "body_bot": 4381.285,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T12:20:00+00:00",
+          "top": 4389.518,
+          "bot": 4379.375,
+          "body_top": 4388.205,
+          "body_bot": 4381.285,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T12:20:00+00:00",
+          "top": 4389.518,
+          "bot": 4379.375,
+          "body_top": 4388.205,
+          "body_bot": 4381.285,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T12:20:00+00:00",
+          "top": 4389.518,
+          "bot": 4379.375,
+          "body_top": 4388.205,
+          "body_bot": 4381.285,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T13:15:00+00:00",
+          "top": 4431.755,
+          "bot": 4425.595,
+          "body_top": 4431.325,
+          "body_bot": 4426.475,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T14:00:00+00:00",
+          "top": 4432.915,
+          "bot": 4420.525,
+          "body_top": 4429.775,
+          "body_bot": 4424.428,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T14:00:00+00:00",
+          "top": 4432.915,
+          "bot": 4420.525,
+          "body_top": 4429.775,
+          "body_bot": 4424.428,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T16:00:00+00:00",
+          "top": 4483.478,
+          "bot": 4477.255,
+          "body_top": 4482.005,
+          "body_bot": 4480.608,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T16:55:00+00:00",
+          "top": 4510.708,
+          "bot": 4507.588,
+          "body_top": 4510.675,
+          "body_bot": 4507.658,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-28T17:50:00+00:00",
+          "top": 4508.438,
+          "bot": 4506.558,
+          "body_top": 4508.095,
+          "body_bot": 4507.468,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-28T18:15:00+00:00",
+          "top": 4512.508,
+          "bot": 4505.238,
+          "body_top": 4509.398,
+          "body_bot": 4507.508,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-28T20:30:00+00:00",
+          "top": 4500.398,
+          "bot": 4497.968,
+          "body_top": 4499.938,
+          "body_bot": 4499.088,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-28T22:00:00+00:00",
+          "top": 4499.265,
+          "bot": 4493.168,
+          "body_top": 4496.705,
+          "body_bot": 4494.685,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T22:40:00+00:00",
+          "top": 4496.168,
+          "bot": 4493.055,
+          "body_top": 4495.138,
+          "body_bot": 4493.925,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-28T22:55:00+00:00",
+          "top": 4493.938,
+          "bot": 4490.608,
+          "body_top": 4493.538,
+          "body_bot": 4490.638,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-28T23:40:00+00:00",
+          "top": 4491.875,
+          "bot": 4488.755,
+          "body_top": 4491.615,
+          "body_bot": 4489.545,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        }
+      ],
+      "fvgs": [
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T00:30:00+00:00",
+          "top": 4448.758,
+          "bot": 4447.725,
+          "consequent_encroachment": 4448.242,
+          "mitigated": true,
+          "size": 1.033
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T01:00:00+00:00",
+          "top": 4450.245,
+          "bot": 4448.085,
+          "consequent_encroachment": 4449.165,
+          "mitigated": true,
+          "size": 2.16
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T01:10:00+00:00",
+          "top": 4442.445,
+          "bot": 4440.125,
+          "consequent_encroachment": 4441.285,
+          "mitigated": true,
+          "size": 2.32
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T01:15:00+00:00",
+          "top": 4437.428,
+          "bot": 4434.795,
+          "consequent_encroachment": 4436.111,
+          "mitigated": true,
+          "size": 2.633
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T01:20:00+00:00",
+          "top": 4431.375,
+          "bot": 4431.075,
+          "consequent_encroachment": 4431.225,
+          "mitigated": true,
+          "size": 0.3
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T01:25:00+00:00",
+          "top": 4426.565,
+          "bot": 4425.385,
+          "consequent_encroachment": 4425.975,
+          "mitigated": true,
+          "size": 1.18
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T01:40:00+00:00",
+          "top": 4420.318,
+          "bot": 4420.038,
+          "consequent_encroachment": 4420.178,
+          "mitigated": true,
+          "size": 0.28
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T01:50:00+00:00",
+          "top": 4416.015,
+          "bot": 4411.038,
+          "consequent_encroachment": 4413.526,
+          "mitigated": true,
+          "size": 4.977
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T02:40:00+00:00",
+          "top": 4405.488,
+          "bot": 4401.998,
+          "consequent_encroachment": 4403.743,
+          "mitigated": true,
+          "size": 3.49
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T02:45:00+00:00",
+          "top": 4400.285,
+          "bot": 4398.035,
+          "consequent_encroachment": 4399.16,
+          "mitigated": true,
+          "size": 2.25
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T03:15:00+00:00",
+          "top": 4391.565,
+          "bot": 4387.605,
+          "consequent_encroachment": 4389.585,
+          "mitigated": true,
+          "size": 3.96
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T03:30:00+00:00",
+          "top": 4383.008,
+          "bot": 4379.895,
+          "consequent_encroachment": 4381.452,
+          "mitigated": true,
+          "size": 3.113
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T03:35:00+00:00",
+          "top": 4379.545,
+          "bot": 4377.775,
+          "consequent_encroachment": 4378.66,
+          "mitigated": true,
+          "size": 1.77
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T04:15:00+00:00",
+          "top": 4375.375,
+          "bot": 4372.298,
+          "consequent_encroachment": 4373.836,
+          "mitigated": true,
+          "size": 3.077
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T05:20:00+00:00",
+          "top": 4376.245,
+          "bot": 4375.905,
+          "consequent_encroachment": 4376.075,
+          "mitigated": true,
+          "size": 0.34
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T05:30:00+00:00",
+          "top": 4386.208,
+          "bot": 4379.658,
+          "consequent_encroachment": 4382.933,
+          "mitigated": true,
+          "size": 6.55
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T05:35:00+00:00",
+          "top": 4388.988,
+          "bot": 4387.555,
+          "consequent_encroachment": 4388.272,
+          "mitigated": true,
+          "size": 1.433
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T05:55:00+00:00",
+          "top": 4390.635,
+          "bot": 4390.298,
+          "consequent_encroachment": 4390.467,
+          "mitigated": true,
+          "size": 0.337
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T06:05:00+00:00",
+          "top": 4385.355,
+          "bot": 4381.308,
+          "consequent_encroachment": 4383.332,
+          "mitigated": true,
+          "size": 4.047
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T07:00:00+00:00",
+          "top": 4386.455,
+          "bot": 4384.455,
+          "consequent_encroachment": 4385.455,
+          "mitigated": true,
+          "size": 2.0
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T07:15:00+00:00",
+          "top": 4392.695,
+          "bot": 4391.518,
+          "consequent_encroachment": 4392.106,
+          "mitigated": true,
+          "size": 1.177
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T09:20:00+00:00",
+          "top": 4393.518,
+          "bot": 4391.895,
+          "consequent_encroachment": 4392.707,
+          "mitigated": true,
+          "size": 1.623
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T10:05:00+00:00",
+          "top": 4398.205,
+          "bot": 4394.648,
+          "consequent_encroachment": 4396.426,
+          "mitigated": true,
+          "size": 3.557
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T10:40:00+00:00",
+          "top": 4397.115,
+          "bot": 4388.998,
+          "consequent_encroachment": 4393.056,
+          "mitigated": true,
+          "size": 8.117
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T10:45:00+00:00",
+          "top": 4387.885,
+          "bot": 4384.478,
+          "consequent_encroachment": 4386.182,
+          "mitigated": true,
+          "size": 3.407
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T11:45:00+00:00",
+          "top": 4384.835,
+          "bot": 4384.385,
+          "consequent_encroachment": 4384.61,
+          "mitigated": true,
+          "size": 0.45
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T11:55:00+00:00",
+          "top": 4387.758,
+          "bot": 4384.385,
+          "consequent_encroachment": 4386.072,
+          "mitigated": true,
+          "size": 3.373
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T12:00:00+00:00",
+          "top": 4389.288,
+          "bot": 4388.285,
+          "consequent_encroachment": 4388.787,
+          "mitigated": true,
+          "size": 1.003
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T12:20:00+00:00",
+          "top": 4387.465,
+          "bot": 4386.785,
+          "consequent_encroachment": 4387.125,
+          "mitigated": true,
+          "size": 0.68
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T12:30:00+00:00",
+          "top": 4391.265,
+          "bot": 4386.785,
+          "consequent_encroachment": 4389.025,
+          "mitigated": false,
+          "size": 4.48
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T12:35:00+00:00",
+          "top": 4397.285,
+          "bot": 4394.185,
+          "consequent_encroachment": 4395.735,
+          "mitigated": false,
+          "size": 3.1
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T12:45:00+00:00",
+          "top": 4409.035,
+          "bot": 4402.885,
+          "consequent_encroachment": 4405.96,
+          "mitigated": false,
+          "size": 6.15
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T12:50:00+00:00",
+          "top": 4420.265,
+          "bot": 4410.095,
+          "consequent_encroachment": 4415.18,
+          "mitigated": false,
+          "size": 10.17
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T12:55:00+00:00",
+          "top": 4428.615,
+          "bot": 4421.385,
+          "consequent_encroachment": 4425.0,
+          "mitigated": true,
+          "size": 7.23
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T13:30:00+00:00",
+          "top": 4427.418,
+          "bot": 4426.245,
+          "consequent_encroachment": 4426.832,
+          "mitigated": true,
+          "size": 1.173
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T14:10:00+00:00",
+          "top": 4450.838,
+          "bot": 4442.335,
+          "consequent_encroachment": 4446.586,
+          "mitigated": false,
+          "size": 8.503
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T14:40:00+00:00",
+          "top": 4465.995,
+          "bot": 4459.918,
+          "consequent_encroachment": 4462.957,
+          "mitigated": false,
+          "size": 6.077
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T15:00:00+00:00",
+          "top": 4472.145,
+          "bot": 4470.555,
+          "consequent_encroachment": 4471.35,
+          "mitigated": false,
+          "size": 1.59
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T15:20:00+00:00",
+          "top": 4475.038,
+          "bot": 4473.825,
+          "consequent_encroachment": 4474.431,
+          "mitigated": false,
+          "size": 1.213
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T16:15:00+00:00",
+          "top": 4494.545,
+          "bot": 4485.208,
+          "consequent_encroachment": 4489.877,
+          "mitigated": false,
+          "size": 9.337
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T16:20:00+00:00",
+          "top": 4498.545,
+          "bot": 4497.285,
+          "consequent_encroachment": 4497.915,
+          "mitigated": true,
+          "size": 1.26
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T16:40:00+00:00",
+          "top": 4504.035,
+          "bot": 4502.865,
+          "consequent_encroachment": 4503.45,
+          "mitigated": true,
+          "size": 1.17
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T18:25:00+00:00",
+          "top": 4507.388,
+          "bot": 4506.218,
+          "consequent_encroachment": 4506.803,
+          "mitigated": false,
+          "size": 1.17
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T18:30:00+00:00",
+          "top": 4505.045,
+          "bot": 4503.358,
+          "consequent_encroachment": 4504.202,
+          "mitigated": false,
+          "size": 1.687
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T20:35:00+00:00",
+          "top": 4497.968,
+          "bot": 4496.378,
+          "consequent_encroachment": 4497.173,
+          "mitigated": false,
+          "size": 1.59
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T22:50:00+00:00",
+          "top": 4494.198,
+          "bot": 4493.938,
+          "consequent_encroachment": 4494.068,
+          "mitigated": true,
+          "size": 0.26
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T23:20:00+00:00",
+          "top": 4494.358,
+          "bot": 4494.178,
+          "consequent_encroachment": 4494.268,
+          "mitigated": true,
+          "size": 0.18
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-28T23:40:00+00:00",
+          "top": 4491.565,
+          "bot": 4490.875,
+          "consequent_encroachment": 4491.22,
+          "mitigated": true,
+          "size": 0.69
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-28T23:50:00+00:00",
+          "top": 4491.375,
+          "bot": 4490.875,
+          "consequent_encroachment": 4491.125,
+          "mitigated": false,
+          "size": 0.5
+        }
+      ]
+    },
+    {
+      "date": "2026-05-29",
+      "timeframe": "M5",
+      "session": "LONDON/NY",
+      "bars": 252,
+      "open": 4494.795,
+      "close": 4537.498,
+      "order_blocks": [
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T00:25:00+00:00",
+          "top": 4500.375,
+          "bot": 4496.215,
+          "body_top": 4499.895,
+          "body_bot": 4497.425,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T00:50:00+00:00",
+          "top": 4496.585,
+          "bot": 4493.365,
+          "body_top": 4494.845,
+          "body_bot": 4494.005,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T00:50:00+00:00",
+          "top": 4496.585,
+          "bot": 4493.365,
+          "body_top": 4494.845,
+          "body_bot": 4494.005,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T00:50:00+00:00",
+          "top": 4496.585,
+          "bot": 4493.365,
+          "body_top": 4494.845,
+          "body_bot": 4494.005,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T01:15:00+00:00",
+          "top": 4520.445,
+          "bot": 4514.195,
+          "body_top": 4518.395,
+          "body_bot": 4514.675,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T01:15:00+00:00",
+          "top": 4520.445,
+          "bot": 4514.195,
+          "body_top": 4518.395,
+          "body_bot": 4514.675,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T04:10:00+00:00",
+          "top": 4503.305,
+          "bot": 4501.565,
+          "body_top": 4503.085,
+          "body_bot": 4502.235,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-29T04:45:00+00:00",
+          "top": 4510.775,
+          "bot": 4508.095,
+          "body_top": 4510.505,
+          "body_bot": 4508.995,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T04:55:00+00:00",
+          "top": 4514.675,
+          "bot": 4508.505,
+          "body_top": 4513.905,
+          "body_bot": 4509.065,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T05:10:00+00:00",
+          "top": 4512.165,
+          "bot": 4508.565,
+          "body_top": 4511.658,
+          "body_bot": 4509.745,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T05:45:00+00:00",
+          "top": 4508.655,
+          "bot": 4505.268,
+          "body_top": 4506.545,
+          "body_bot": 4505.835,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-29T06:15:00+00:00",
+          "top": 4515.655,
+          "bot": 4509.675,
+          "body_top": 4515.445,
+          "body_bot": 4511.285,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-29T07:20:00+00:00",
+          "top": 4515.665,
+          "bot": 4511.725,
+          "body_top": 4515.035,
+          "body_bot": 4511.725,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T07:55:00+00:00",
+          "top": 4525.355,
+          "bot": 4522.515,
+          "body_top": 4524.565,
+          "body_bot": 4523.008,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T08:45:00+00:00",
+          "top": 4515.925,
+          "bot": 4510.825,
+          "body_top": 4514.895,
+          "body_bot": 4511.105,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T08:45:00+00:00",
+          "top": 4515.925,
+          "bot": 4510.825,
+          "body_top": 4514.895,
+          "body_bot": 4511.105,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T08:45:00+00:00",
+          "top": 4515.925,
+          "bot": 4510.825,
+          "body_top": 4514.895,
+          "body_bot": 4511.105,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T09:10:00+00:00",
+          "top": 4530.355,
+          "bot": 4523.145,
+          "body_top": 4528.765,
+          "body_bot": 4523.615,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-29T09:20:00+00:00",
+          "top": 4528.015,
+          "bot": 4521.925,
+          "body_top": 4527.635,
+          "body_bot": 4522.475,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-29T10:15:00+00:00",
+          "top": 4530.035,
+          "bot": 4525.535,
+          "body_top": 4528.318,
+          "body_bot": 4526.555,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-29T11:45:00+00:00",
+          "top": 4533.745,
+          "bot": 4528.975,
+          "body_top": 4531.045,
+          "body_bot": 4529.315,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-29T11:45:00+00:00",
+          "top": 4533.745,
+          "bot": 4528.975,
+          "body_top": 4531.045,
+          "body_bot": 4529.315,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T11:55:00+00:00",
+          "top": 4538.765,
+          "bot": 4533.495,
+          "body_top": 4538.225,
+          "body_bot": 4533.745,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T12:15:00+00:00",
+          "top": 4531.705,
+          "bot": 4527.555,
+          "body_top": 4530.275,
+          "body_bot": 4528.235,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T13:30:00+00:00",
+          "top": 4532.015,
+          "bot": 4524.665,
+          "body_top": 4528.025,
+          "body_bot": 4524.858,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-29T13:55:00+00:00",
+          "top": 4540.645,
+          "bot": 4535.135,
+          "body_top": 4538.435,
+          "body_bot": 4536.685,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T14:05:00+00:00",
+          "top": 4552.565,
+          "bot": 4546.085,
+          "body_top": 4550.875,
+          "body_bot": 4547.815,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BULL",
+          "anchor_time": "2026-05-29T14:35:00+00:00",
+          "top": 4536.408,
+          "bot": 4530.575,
+          "body_top": 4536.158,
+          "body_bot": 4531.515,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-29T14:45:00+00:00",
+          "top": 4540.775,
+          "bot": 4536.525,
+          "body_top": 4540.115,
+          "body_bot": 4539.485,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "STRONG"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-29T14:45:00+00:00",
+          "top": 4540.775,
+          "bot": 4536.525,
+          "body_top": 4540.115,
+          "body_bot": 4539.485,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-29T17:15:00+00:00",
+          "top": 4566.685,
+          "bot": 4563.245,
+          "body_top": 4565.155,
+          "body_bot": 4563.465,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-29T18:30:00+00:00",
+          "top": 4560.875,
+          "bot": 4559.005,
+          "body_top": 4560.475,
+          "body_bot": 4559.005,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-29T18:55:00+00:00",
+          "top": 4556.425,
+          "bot": 4552.605,
+          "body_top": 4553.805,
+          "body_bot": 4552.965,
+          "mitigated": false,
+          "breaker": true,
+          "strength": "MEDIUM"
+        },
+        {
+          "side": "BEAR",
+          "anchor_time": "2026-05-29T19:05:00+00:00",
+          "top": 4558.105,
+          "bot": 4554.025,
+          "body_top": 4558.105,
+          "body_bot": 4554.195,
+          "mitigated": false,
+          "breaker": false,
+          "strength": "MEDIUM"
+        }
+      ],
+      "fvgs": [
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T01:00:00+00:00",
+          "top": 4498.525,
+          "bot": 4495.935,
+          "consequent_encroachment": 4497.23,
+          "mitigated": true,
+          "size": 2.59
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T01:05:00+00:00",
+          "top": 4507.775,
+          "bot": 4503.335,
+          "consequent_encroachment": 4505.555,
+          "mitigated": true,
+          "size": 4.44
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T01:10:00+00:00",
+          "top": 4514.195,
+          "bot": 4509.005,
+          "consequent_encroachment": 4511.6,
+          "mitigated": true,
+          "size": 5.19
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T01:20:00+00:00",
+          "top": 4514.195,
+          "bot": 4513.165,
+          "consequent_encroachment": 4513.68,
+          "mitigated": true,
+          "size": 1.03
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T01:25:00+00:00",
+          "top": 4512.495,
+          "bot": 4505.515,
+          "consequent_encroachment": 4509.005,
+          "mitigated": true,
+          "size": 6.98
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T02:20:00+00:00",
+          "top": 4504.935,
+          "bot": 4504.775,
+          "consequent_encroachment": 4504.855,
+          "mitigated": true,
+          "size": 0.16
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T02:55:00+00:00",
+          "top": 4501.895,
+          "bot": 4501.695,
+          "consequent_encroachment": 4501.795,
+          "mitigated": true,
+          "size": 0.2
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T03:55:00+00:00",
+          "top": 4500.885,
+          "bot": 4500.315,
+          "consequent_encroachment": 4500.6,
+          "mitigated": false,
+          "size": 0.57
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T04:15:00+00:00",
+          "top": 4503.895,
+          "bot": 4503.305,
+          "consequent_encroachment": 4503.6,
+          "mitigated": true,
+          "size": 0.59
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T04:20:00+00:00",
+          "top": 4508.675,
+          "bot": 4504.835,
+          "consequent_encroachment": 4506.755,
+          "mitigated": true,
+          "size": 3.84
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T05:30:00+00:00",
+          "top": 4509.098,
+          "bot": 4508.028,
+          "consequent_encroachment": 4508.563,
+          "mitigated": true,
+          "size": 1.07
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T05:50:00+00:00",
+          "top": 4510.405,
+          "bot": 4508.655,
+          "consequent_encroachment": 4509.53,
+          "mitigated": false,
+          "size": 1.75
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T06:20:00+00:00",
+          "top": 4516.045,
+          "bot": 4515.655,
+          "consequent_encroachment": 4515.85,
+          "mitigated": true,
+          "size": 0.39
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T06:50:00+00:00",
+          "top": 4521.465,
+          "bot": 4519.745,
+          "consequent_encroachment": 4520.605,
+          "mitigated": true,
+          "size": 1.72
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T07:00:00+00:00",
+          "top": 4521.465,
+          "bot": 4520.625,
+          "consequent_encroachment": 4521.045,
+          "mitigated": true,
+          "size": 0.84
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T07:10:00+00:00",
+          "top": 4517.785,
+          "bot": 4516.875,
+          "consequent_encroachment": 4517.33,
+          "mitigated": true,
+          "size": 0.91
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T07:30:00+00:00",
+          "top": 4519.915,
+          "bot": 4514.025,
+          "consequent_encroachment": 4516.97,
+          "mitigated": true,
+          "size": 5.89
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T08:00:00+00:00",
+          "top": 4522.515,
+          "bot": 4520.518,
+          "consequent_encroachment": 4521.516,
+          "mitigated": true,
+          "size": 1.997
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T09:00:00+00:00",
+          "top": 4517.255,
+          "bot": 4515.025,
+          "consequent_encroachment": 4516.14,
+          "mitigated": true,
+          "size": 2.23
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T09:05:00+00:00",
+          "top": 4523.145,
+          "bot": 4519.125,
+          "consequent_encroachment": 4521.135,
+          "mitigated": true,
+          "size": 4.02
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T09:10:00+00:00",
+          "top": 4526.768,
+          "bot": 4523.905,
+          "consequent_encroachment": 4525.336,
+          "mitigated": true,
+          "size": 2.863
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T09:40:00+00:00",
+          "top": 4531.855,
+          "bot": 4530.335,
+          "consequent_encroachment": 4531.095,
+          "mitigated": true,
+          "size": 1.52
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T09:55:00+00:00",
+          "top": 4531.078,
+          "bot": 4530.825,
+          "consequent_encroachment": 4530.952,
+          "mitigated": true,
+          "size": 0.253
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T10:00:00+00:00",
+          "top": 4529.458,
+          "bot": 4528.395,
+          "consequent_encroachment": 4528.926,
+          "mitigated": true,
+          "size": 1.063
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T10:25:00+00:00",
+          "top": 4530.165,
+          "bot": 4527.635,
+          "consequent_encroachment": 4528.9,
+          "mitigated": true,
+          "size": 2.53
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T10:30:00+00:00",
+          "top": 4538.055,
+          "bot": 4530.825,
+          "consequent_encroachment": 4534.44,
+          "mitigated": true,
+          "size": 7.23
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T11:05:00+00:00",
+          "top": 4535.405,
+          "bot": 4533.205,
+          "consequent_encroachment": 4534.305,
+          "mitigated": true,
+          "size": 2.2
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T11:25:00+00:00",
+          "top": 4530.105,
+          "bot": 4528.385,
+          "consequent_encroachment": 4529.245,
+          "mitigated": true,
+          "size": 1.72
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T11:40:00+00:00",
+          "top": 4528.975,
+          "bot": 4528.785,
+          "consequent_encroachment": 4528.88,
+          "mitigated": true,
+          "size": 0.19
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T12:00:00+00:00",
+          "top": 4533.495,
+          "bot": 4530.425,
+          "consequent_encroachment": 4531.96,
+          "mitigated": true,
+          "size": 3.07
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T12:20:00+00:00",
+          "top": 4527.555,
+          "bot": 4524.495,
+          "consequent_encroachment": 4526.025,
+          "mitigated": true,
+          "size": 3.06
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T12:30:00+00:00",
+          "top": 4520.325,
+          "bot": 4518.635,
+          "consequent_encroachment": 4519.48,
+          "mitigated": true,
+          "size": 1.69
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T13:20:00+00:00",
+          "top": 4525.195,
+          "bot": 4524.245,
+          "consequent_encroachment": 4524.72,
+          "mitigated": false,
+          "size": 0.95
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T14:00:00+00:00",
+          "top": 4546.085,
+          "bot": 4540.645,
+          "consequent_encroachment": 4543.365,
+          "mitigated": true,
+          "size": 5.44
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T14:10:00+00:00",
+          "top": 4546.085,
+          "bot": 4544.825,
+          "consequent_encroachment": 4545.455,
+          "mitigated": true,
+          "size": 1.26
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T14:15:00+00:00",
+          "top": 4543.565,
+          "bot": 4540.175,
+          "consequent_encroachment": 4541.87,
+          "mitigated": true,
+          "size": 3.39
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T14:20:00+00:00",
+          "top": 4537.505,
+          "bot": 4533.035,
+          "consequent_encroachment": 4535.27,
+          "mitigated": true,
+          "size": 4.47
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T14:40:00+00:00",
+          "top": 4536.525,
+          "bot": 4536.408,
+          "consequent_encroachment": 4536.467,
+          "mitigated": false,
+          "size": 0.117
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T14:50:00+00:00",
+          "top": 4555.495,
+          "bot": 4540.775,
+          "consequent_encroachment": 4548.135,
+          "mitigated": true,
+          "size": 14.72
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T15:00:00+00:00",
+          "top": 4574.015,
+          "bot": 4570.335,
+          "consequent_encroachment": 4572.175,
+          "mitigated": true,
+          "size": 3.68
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T15:05:00+00:00",
+          "top": 4585.635,
+          "bot": 4578.375,
+          "consequent_encroachment": 4582.005,
+          "mitigated": true,
+          "size": 7.26
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T15:20:00+00:00",
+          "top": 4585.045,
+          "bot": 4584.845,
+          "consequent_encroachment": 4584.945,
+          "mitigated": false,
+          "size": 0.2
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T15:35:00+00:00",
+          "top": 4576.875,
+          "bot": 4574.845,
+          "consequent_encroachment": 4575.86,
+          "mitigated": false,
+          "size": 2.03
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T15:40:00+00:00",
+          "top": 4571.095,
+          "bot": 4568.795,
+          "consequent_encroachment": 4569.945,
+          "mitigated": true,
+          "size": 2.3
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T16:05:00+00:00",
+          "top": 4567.125,
+          "bot": 4564.585,
+          "consequent_encroachment": 4565.855,
+          "mitigated": true,
+          "size": 2.54
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T16:30:00+00:00",
+          "top": 4567.365,
+          "bot": 4563.745,
+          "consequent_encroachment": 4565.555,
+          "mitigated": true,
+          "size": 3.62
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T16:45:00+00:00",
+          "top": 4568.155,
+          "bot": 4565.475,
+          "consequent_encroachment": 4566.815,
+          "mitigated": false,
+          "size": 2.68
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T17:40:00+00:00",
+          "top": 4557.985,
+          "bot": 4557.225,
+          "consequent_encroachment": 4557.605,
+          "mitigated": true,
+          "size": 0.76
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T18:00:00+00:00",
+          "top": 4555.335,
+          "bot": 4553.585,
+          "consequent_encroachment": 4554.46,
+          "mitigated": true,
+          "size": 1.75
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T18:40:00+00:00",
+          "top": 4559.545,
+          "bot": 4557.375,
+          "consequent_encroachment": 4558.46,
+          "mitigated": false,
+          "size": 2.17
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T18:45:00+00:00",
+          "top": 4557.095,
+          "bot": 4554.235,
+          "consequent_encroachment": 4555.665,
+          "mitigated": true,
+          "size": 2.86
+        },
+        {
+          "side": "BULL",
+          "middle_time": "2026-05-29T19:05:00+00:00",
+          "top": 4557.605,
+          "bot": 4554.595,
+          "consequent_encroachment": 4556.1,
+          "mitigated": true,
+          "size": 3.01
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T19:30:00+00:00",
+          "top": 4554.245,
+          "bot": 4553.565,
+          "consequent_encroachment": 4553.905,
+          "mitigated": false,
+          "size": 0.68
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T19:40:00+00:00",
+          "top": 4551.445,
+          "bot": 4551.155,
+          "consequent_encroachment": 4551.3,
+          "mitigated": false,
+          "size": 0.29
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T19:45:00+00:00",
+          "top": 4550.695,
+          "bot": 4549.278,
+          "consequent_encroachment": 4549.986,
+          "mitigated": false,
+          "size": 1.417
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T19:50:00+00:00",
+          "top": 4548.095,
+          "bot": 4547.695,
+          "consequent_encroachment": 4547.895,
+          "mitigated": true,
+          "size": 0.4
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T20:20:00+00:00",
+          "top": 4544.975,
+          "bot": 4544.795,
+          "consequent_encroachment": 4544.885,
+          "mitigated": false,
+          "size": 0.18
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T20:25:00+00:00",
+          "top": 4543.845,
+          "bot": 4542.835,
+          "consequent_encroachment": 4543.34,
+          "mitigated": false,
+          "size": 1.01
+        },
+        {
+          "side": "BEAR",
+          "middle_time": "2026-05-29T20:50:00+00:00",
+          "top": 4541.195,
+          "bot": 4540.935,
+          "consequent_encroachment": 4541.065,
+          "mitigated": false,
+          "size": 0.26
+        }
+      ]
+    }
+  ]
+}

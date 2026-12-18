@@ -1,0 +1,28 @@
+{
+ "config": {
+  "trades": 2076,
+  "wins": 1462,
+  "losses": 610,
+  "timeouts": 4,
+  "win_rate": 0.704,
+  "profit_factor": 1.307,
+  "avg_r": 0.091,
+  "max_drawdown_r": 17.594,
+  "expectancy": 0.091,
+  "killzone": false,
+  "rr": 2.0,
+  "cooldown": 0,
+  "min_score": 40
+ },
+ "full_metrics": {
+  "trades": 4417,
+  "wins": 3091,
+  "losses": 1320,
+  "timeouts": 6,
+  "win_rate": 0.7,
+  "profit_factor": 1.256,
+  "avg_r": 0.077,
+  "max_drawdown_r": 30.134,
+  "expectancy": 0.077
+ }
+}

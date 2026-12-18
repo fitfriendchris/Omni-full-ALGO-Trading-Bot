@@ -486,7 +486,8 @@ def simulate_trades(bars: list[Bar], signals: list[dict], one_position: bool = T
         # Use signal SL/TP but recompute R relative to actual entry
         risk = abs(entry - sig["sl"])
         reward = abs(sig["tp"] - entry)
-        if risk <= 0:
+        atr_floor = _atr(bars[max(0, i - 20):i + 1], 14) * 0.1
+        if risk <= 0 or risk < atr_floor:  # degenerate stop — skip trade
             continue
         direction = sig["direction"]
         t = Trade(direction=direction, entry=entry, sl=sig["sl"], tp=sig["tp"],
